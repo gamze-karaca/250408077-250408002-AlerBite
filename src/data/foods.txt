@@ -1,0 +1,118 @@
+# Malzeme | 100 g başına yaklaşık protein, karbonhidrat, yağ (g) | bildirilen alerjenler
+Buğday unu|10 76 1|Gluten
+İrmik|13 73 1|Gluten
+Bulgur|12 76 1|Gluten
+İnce bulgur|12 76 1|Gluten
+Aşurelik buğday|12 72 2|Gluten
+Yufka|8 55 2|Gluten
+Baklavalık yufka|8 59 2|Gluten
+Tel kadayıf|9 64 2|Gluten
+Ekmek|9 49 3|Gluten
+Pide|9 54 2|Gluten
+Lavaş|9 55 3|Gluten
+Galeta unu|13 71 5|Gluten
+Tel şehriye|12 74 2|Gluten
+Arpa şehriye|12 74 2|Gluten
+Yumurtalı erişte|13 70 4|Gluten,Yumurta
+Kıymalı mantı|12 39 7|Gluten,Yumurta
+Tarhana (yoğurtlu ve unlu)|13 66 4|Gluten,Süt
+Pirinç|7 80 1
+Mısır unu|7 77 4
+Mısır nişastası|0 91 0
+Kuru maya|40 41 8
+Karbonat|0 0 0
+Kabartma tozu|0 27 0
+Kırmızı mercimek|25 60 1
+Yeşil mercimek|25 60 1
+Haşlanmış nohut|9 27 3
+Haşlanmış kuru fasulye|9 25 1
+Haşlanmış barbunya|9 24 1
+Kuru iç bakla|26 58 2
+Dana kıyma|19 0 16
+Kuzu kıyma|17 0 23
+Dana kuşbaşı|21 0 8
+Kuzu kuşbaşı|20 0 12
+Kuzu gerdan (kemiksiz)|19 0 15
+Tavuk göğsü|23 0 3
+Sucuk|20 2 37
+Ciğer|18 4 4
+Kuyruk yağı|1 0 94
+Hamsi (ayıklanmış)|20 0 5|Balık
+Levrek fileto|19 0 3|Balık
+Palamut dilimi|20 0 7|Balık
+Uskumru fileto|19 0 14|Balık
+Alabalık fileto|20 0 6|Balık
+Midye eti|12 4 2|Yumuşakçalar
+Yumurta|13 1 10|Yumurta
+Yoğurt|4 5 3|Süt
+Süzme yoğurt|8 4 7|Süt
+Süt|3 5 3|Süt
+Tereyağı|1 1 81|Süt
+Kaymak|3 3 60|Süt
+Beyaz peynir|14 4 21|Süt
+Kaşar peyniri|25 2 27|Süt
+Kolot peyniri|24 2 25|Süt
+Tuzsuz taze peynir|16 3 17|Süt
+Zeytinyağı|0 0 100
+Ayçiçek yağı|0 0 100
+Domates|1 4 0
+Domates salçası|4 19 1
+Biber salçası|3 18 1
+Kırmızı biber|1 6 0
+Sivri biber|1 5 0
+Dolmalık biber|1 5 0
+Patlıcan|1 6 0
+Patates|2 17 0
+Soğan|1 9 0
+Sarımsak|6 33 1
+Havuç|1 10 0
+Kabak|1 3 0
+Karalahana|3 8 1
+Lahana|1 6 0
+Pazı|2 4 0
+Ispanak|3 4 0
+Enginar çanağı|3 11 0
+Bezelye|5 14 0
+Asma yaprağı|6 17 2
+Taze fasulye|2 7 0
+Pırasa|2 14 0
+Kereviz|2 9 0|Kereviz
+Bamya|2 7 0
+Salatalık|1 4 0
+Semizotu|2 3 0
+Deniz börülcesi|2 3 0
+Maydanoz|3 6 1
+Dereotu|3 7 1
+Taze soğan|2 7 0
+Taze nane|4 8 1
+Kuru nane|20 52 6
+Pul biber|12 50 14
+Karabiber|10 64 3
+Kimyon|18 44 22
+Tarçın|4 81 1
+Yenibahar|6 72 9
+Sumak|5 50 8
+Tuz|0 0 0
+Su|0 0 0
+Limon suyu|0 7 0
+Portakal suyu|1 10 0
+Nar ekşisi|1 68 0
+Pekmez|1 75 0
+Şeker|0 100 0
+Pudra şekeri|0 100 0
+Antep fıstığı|20 28 45|Sert kabuklu meyveler
+Ceviz|15 14 65|Sert kabuklu meyveler
+Fındık|15 17 61|Sert kabuklu meyveler
+Badem|21 22 50|Sert kabuklu meyveler
+Çam fıstığı|14 13 68
+Susam|18 23 50|Susam
+Tahin|17 21 54|Susam
+Kuş üzümü|3 75 1
+Kuru üzüm|3 79 1
+Kuru kayısı (sülfitsiz)|3 63 1
+Nar tanesi|2 19 1
+Vişne|1 12 0
+Balkabağı|1 7 0
+Ayva|0 15 0
+Üzüm suyu|0 15 0
+Marul|1 3 0

@@ -1,0 +1,6668 @@
+{
+  "foods": {
+    "Buğday unu": {
+      "macros": [
+        10,
+        76,
+        1
+      ],
+      "allergens": [
+        "Gluten"
+      ]
+    },
+    "İrmik": {
+      "macros": [
+        13,
+        73,
+        1
+      ],
+      "allergens": [
+        "Gluten"
+      ]
+    },
+    "Bulgur": {
+      "macros": [
+        12,
+        76,
+        1
+      ],
+      "allergens": [
+        "Gluten"
+      ]
+    },
+    "İnce bulgur": {
+      "macros": [
+        12,
+        76,
+        1
+      ],
+      "allergens": [
+        "Gluten"
+      ]
+    },
+    "Aşurelik buğday": {
+      "macros": [
+        12,
+        72,
+        2
+      ],
+      "allergens": [
+        "Gluten"
+      ]
+    },
+    "Yufka": {
+      "macros": [
+        8,
+        55,
+        2
+      ],
+      "allergens": [
+        "Gluten"
+      ]
+    },
+    "Baklavalık yufka": {
+      "macros": [
+        8,
+        59,
+        2
+      ],
+      "allergens": [
+        "Gluten"
+      ]
+    },
+    "Tel kadayıf": {
+      "macros": [
+        9,
+        64,
+        2
+      ],
+      "allergens": [
+        "Gluten"
+      ]
+    },
+    "Ekmek": {
+      "macros": [
+        9,
+        49,
+        3
+      ],
+      "allergens": [
+        "Gluten"
+      ]
+    },
+    "Pide": {
+      "macros": [
+        9,
+        54,
+        2
+      ],
+      "allergens": [
+        "Gluten"
+      ]
+    },
+    "Lavaş": {
+      "macros": [
+        9,
+        55,
+        3
+      ],
+      "allergens": [
+        "Gluten"
+      ]
+    },
+    "Galeta unu": {
+      "macros": [
+        13,
+        71,
+        5
+      ],
+      "allergens": [
+        "Gluten"
+      ]
+    },
+    "Tel şehriye": {
+      "macros": [
+        12,
+        74,
+        2
+      ],
+      "allergens": [
+        "Gluten"
+      ]
+    },
+    "Arpa şehriye": {
+      "macros": [
+        12,
+        74,
+        2
+      ],
+      "allergens": [
+        "Gluten"
+      ]
+    },
+    "Yumurtalı erişte": {
+      "macros": [
+        13,
+        70,
+        4
+      ],
+      "allergens": [
+        "Gluten",
+        "Yumurta"
+      ]
+    },
+    "Kıymalı mantı": {
+      "macros": [
+        12,
+        39,
+        7
+      ],
+      "allergens": [
+        "Gluten",
+        "Yumurta"
+      ]
+    },
+    "Tarhana (yoğurtlu ve unlu)": {
+      "macros": [
+        13,
+        66,
+        4
+      ],
+      "allergens": [
+        "Gluten",
+        "Süt"
+      ]
+    },
+    "Pirinç": {
+      "macros": [
+        7,
+        80,
+        1
+      ],
+      "allergens": []
+    },
+    "Mısır unu": {
+      "macros": [
+        7,
+        77,
+        4
+      ],
+      "allergens": []
+    },
+    "Mısır nişastası": {
+      "macros": [
+        0,
+        91,
+        0
+      ],
+      "allergens": []
+    },
+    "Kuru maya": {
+      "macros": [
+        40,
+        41,
+        8
+      ],
+      "allergens": []
+    },
+    "Karbonat": {
+      "macros": [
+        0,
+        0,
+        0
+      ],
+      "allergens": []
+    },
+    "Kabartma tozu": {
+      "macros": [
+        0,
+        27,
+        0
+      ],
+      "allergens": []
+    },
+    "Kırmızı mercimek": {
+      "macros": [
+        25,
+        60,
+        1
+      ],
+      "allergens": []
+    },
+    "Yeşil mercimek": {
+      "macros": [
+        25,
+        60,
+        1
+      ],
+      "allergens": []
+    },
+    "Haşlanmış nohut": {
+      "macros": [
+        9,
+        27,
+        3
+      ],
+      "allergens": []
+    },
+    "Haşlanmış kuru fasulye": {
+      "macros": [
+        9,
+        25,
+        1
+      ],
+      "allergens": []
+    },
+    "Haşlanmış barbunya": {
+      "macros": [
+        9,
+        24,
+        1
+      ],
+      "allergens": []
+    },
+    "Kuru iç bakla": {
+      "macros": [
+        26,
+        58,
+        2
+      ],
+      "allergens": []
+    },
+    "Dana kıyma": {
+      "macros": [
+        19,
+        0,
+        16
+      ],
+      "allergens": []
+    },
+    "Kuzu kıyma": {
+      "macros": [
+        17,
+        0,
+        23
+      ],
+      "allergens": []
+    },
+    "Dana kuşbaşı": {
+      "macros": [
+        21,
+        0,
+        8
+      ],
+      "allergens": []
+    },
+    "Kuzu kuşbaşı": {
+      "macros": [
+        20,
+        0,
+        12
+      ],
+      "allergens": []
+    },
+    "Kuzu gerdan (kemiksiz)": {
+      "macros": [
+        19,
+        0,
+        15
+      ],
+      "allergens": []
+    },
+    "Tavuk göğsü": {
+      "macros": [
+        23,
+        0,
+        3
+      ],
+      "allergens": []
+    },
+    "Sucuk": {
+      "macros": [
+        20,
+        2,
+        37
+      ],
+      "allergens": []
+    },
+    "Ciğer": {
+      "macros": [
+        18,
+        4,
+        4
+      ],
+      "allergens": []
+    },
+    "Kuyruk yağı": {
+      "macros": [
+        1,
+        0,
+        94
+      ],
+      "allergens": []
+    },
+    "Hamsi (ayıklanmış)": {
+      "macros": [
+        20,
+        0,
+        5
+      ],
+      "allergens": [
+        "Balık"
+      ]
+    },
+    "Levrek fileto": {
+      "macros": [
+        19,
+        0,
+        3
+      ],
+      "allergens": [
+        "Balık"
+      ]
+    },
+    "Palamut dilimi": {
+      "macros": [
+        20,
+        0,
+        7
+      ],
+      "allergens": [
+        "Balık"
+      ]
+    },
+    "Uskumru fileto": {
+      "macros": [
+        19,
+        0,
+        14
+      ],
+      "allergens": [
+        "Balık"
+      ]
+    },
+    "Alabalık fileto": {
+      "macros": [
+        20,
+        0,
+        6
+      ],
+      "allergens": [
+        "Balık"
+      ]
+    },
+    "Midye eti": {
+      "macros": [
+        12,
+        4,
+        2
+      ],
+      "allergens": [
+        "Yumuşakçalar"
+      ]
+    },
+    "Yumurta": {
+      "macros": [
+        13,
+        1,
+        10
+      ],
+      "allergens": [
+        "Yumurta"
+      ]
+    },
+    "Yoğurt": {
+      "macros": [
+        4,
+        5,
+        3
+      ],
+      "allergens": [
+        "Süt"
+      ]
+    },
+    "Süzme yoğurt": {
+      "macros": [
+        8,
+        4,
+        7
+      ],
+      "allergens": [
+        "Süt"
+      ]
+    },
+    "Süt": {
+      "macros": [
+        3,
+        5,
+        3
+      ],
+      "allergens": [
+        "Süt"
+      ]
+    },
+    "Tereyağı": {
+      "macros": [
+        1,
+        1,
+        81
+      ],
+      "allergens": [
+        "Süt"
+      ]
+    },
+    "Kaymak": {
+      "macros": [
+        3,
+        3,
+        60
+      ],
+      "allergens": [
+        "Süt"
+      ]
+    },
+    "Beyaz peynir": {
+      "macros": [
+        14,
+        4,
+        21
+      ],
+      "allergens": [
+        "Süt"
+      ]
+    },
+    "Kaşar peyniri": {
+      "macros": [
+        25,
+        2,
+        27
+      ],
+      "allergens": [
+        "Süt"
+      ]
+    },
+    "Kolot peyniri": {
+      "macros": [
+        24,
+        2,
+        25
+      ],
+      "allergens": [
+        "Süt"
+      ]
+    },
+    "Tuzsuz taze peynir": {
+      "macros": [
+        16,
+        3,
+        17
+      ],
+      "allergens": [
+        "Süt"
+      ]
+    },
+    "Zeytinyağı": {
+      "macros": [
+        0,
+        0,
+        100
+      ],
+      "allergens": []
+    },
+    "Ayçiçek yağı": {
+      "macros": [
+        0,
+        0,
+        100
+      ],
+      "allergens": []
+    },
+    "Domates": {
+      "macros": [
+        1,
+        4,
+        0
+      ],
+      "allergens": []
+    },
+    "Domates salçası": {
+      "macros": [
+        4,
+        19,
+        1
+      ],
+      "allergens": []
+    },
+    "Biber salçası": {
+      "macros": [
+        3,
+        18,
+        1
+      ],
+      "allergens": []
+    },
+    "Kırmızı biber": {
+      "macros": [
+        1,
+        6,
+        0
+      ],
+      "allergens": []
+    },
+    "Sivri biber": {
+      "macros": [
+        1,
+        5,
+        0
+      ],
+      "allergens": []
+    },
+    "Dolmalık biber": {
+      "macros": [
+        1,
+        5,
+        0
+      ],
+      "allergens": []
+    },
+    "Patlıcan": {
+      "macros": [
+        1,
+        6,
+        0
+      ],
+      "allergens": []
+    },
+    "Patates": {
+      "macros": [
+        2,
+        17,
+        0
+      ],
+      "allergens": []
+    },
+    "Soğan": {
+      "macros": [
+        1,
+        9,
+        0
+      ],
+      "allergens": []
+    },
+    "Sarımsak": {
+      "macros": [
+        6,
+        33,
+        1
+      ],
+      "allergens": []
+    },
+    "Havuç": {
+      "macros": [
+        1,
+        10,
+        0
+      ],
+      "allergens": []
+    },
+    "Kabak": {
+      "macros": [
+        1,
+        3,
+        0
+      ],
+      "allergens": []
+    },
+    "Karalahana": {
+      "macros": [
+        3,
+        8,
+        1
+      ],
+      "allergens": []
+    },
+    "Lahana": {
+      "macros": [
+        1,
+        6,
+        0
+      ],
+      "allergens": []
+    },
+    "Pazı": {
+      "macros": [
+        2,
+        4,
+        0
+      ],
+      "allergens": []
+    },
+    "Ispanak": {
+      "macros": [
+        3,
+        4,
+        0
+      ],
+      "allergens": []
+    },
+    "Enginar çanağı": {
+      "macros": [
+        3,
+        11,
+        0
+      ],
+      "allergens": []
+    },
+    "Bezelye": {
+      "macros": [
+        5,
+        14,
+        0
+      ],
+      "allergens": []
+    },
+    "Asma yaprağı": {
+      "macros": [
+        6,
+        17,
+        2
+      ],
+      "allergens": []
+    },
+    "Taze fasulye": {
+      "macros": [
+        2,
+        7,
+        0
+      ],
+      "allergens": []
+    },
+    "Pırasa": {
+      "macros": [
+        2,
+        14,
+        0
+      ],
+      "allergens": []
+    },
+    "Kereviz": {
+      "macros": [
+        2,
+        9,
+        0
+      ],
+      "allergens": [
+        "Kereviz"
+      ]
+    },
+    "Bamya": {
+      "macros": [
+        2,
+        7,
+        0
+      ],
+      "allergens": []
+    },
+    "Salatalık": {
+      "macros": [
+        1,
+        4,
+        0
+      ],
+      "allergens": []
+    },
+    "Semizotu": {
+      "macros": [
+        2,
+        3,
+        0
+      ],
+      "allergens": []
+    },
+    "Deniz börülcesi": {
+      "macros": [
+        2,
+        3,
+        0
+      ],
+      "allergens": []
+    },
+    "Maydanoz": {
+      "macros": [
+        3,
+        6,
+        1
+      ],
+      "allergens": []
+    },
+    "Dereotu": {
+      "macros": [
+        3,
+        7,
+        1
+      ],
+      "allergens": []
+    },
+    "Taze soğan": {
+      "macros": [
+        2,
+        7,
+        0
+      ],
+      "allergens": []
+    },
+    "Taze nane": {
+      "macros": [
+        4,
+        8,
+        1
+      ],
+      "allergens": []
+    },
+    "Kuru nane": {
+      "macros": [
+        20,
+        52,
+        6
+      ],
+      "allergens": []
+    },
+    "Pul biber": {
+      "macros": [
+        12,
+        50,
+        14
+      ],
+      "allergens": []
+    },
+    "Karabiber": {
+      "macros": [
+        10,
+        64,
+        3
+      ],
+      "allergens": []
+    },
+    "Kimyon": {
+      "macros": [
+        18,
+        44,
+        22
+      ],
+      "allergens": []
+    },
+    "Tarçın": {
+      "macros": [
+        4,
+        81,
+        1
+      ],
+      "allergens": []
+    },
+    "Yenibahar": {
+      "macros": [
+        6,
+        72,
+        9
+      ],
+      "allergens": []
+    },
+    "Sumak": {
+      "macros": [
+        5,
+        50,
+        8
+      ],
+      "allergens": []
+    },
+    "Tuz": {
+      "macros": [
+        0,
+        0,
+        0
+      ],
+      "allergens": []
+    },
+    "Su": {
+      "macros": [
+        0,
+        0,
+        0
+      ],
+      "allergens": []
+    },
+    "Limon suyu": {
+      "macros": [
+        0,
+        7,
+        0
+      ],
+      "allergens": []
+    },
+    "Portakal suyu": {
+      "macros": [
+        1,
+        10,
+        0
+      ],
+      "allergens": []
+    },
+    "Nar ekşisi": {
+      "macros": [
+        1,
+        68,
+        0
+      ],
+      "allergens": []
+    },
+    "Pekmez": {
+      "macros": [
+        1,
+        75,
+        0
+      ],
+      "allergens": []
+    },
+    "Şeker": {
+      "macros": [
+        0,
+        100,
+        0
+      ],
+      "allergens": []
+    },
+    "Pudra şekeri": {
+      "macros": [
+        0,
+        100,
+        0
+      ],
+      "allergens": []
+    },
+    "Antep fıstığı": {
+      "macros": [
+        20,
+        28,
+        45
+      ],
+      "allergens": [
+        "Sert kabuklu meyveler"
+      ]
+    },
+    "Ceviz": {
+      "macros": [
+        15,
+        14,
+        65
+      ],
+      "allergens": [
+        "Sert kabuklu meyveler"
+      ]
+    },
+    "Fındık": {
+      "macros": [
+        15,
+        17,
+        61
+      ],
+      "allergens": [
+        "Sert kabuklu meyveler"
+      ]
+    },
+    "Badem": {
+      "macros": [
+        21,
+        22,
+        50
+      ],
+      "allergens": [
+        "Sert kabuklu meyveler"
+      ]
+    },
+    "Çam fıstığı": {
+      "macros": [
+        14,
+        13,
+        68
+      ],
+      "allergens": []
+    },
+    "Susam": {
+      "macros": [
+        18,
+        23,
+        50
+      ],
+      "allergens": [
+        "Susam"
+      ]
+    },
+    "Tahin": {
+      "macros": [
+        17,
+        21,
+        54
+      ],
+      "allergens": [
+        "Susam"
+      ]
+    },
+    "Kuş üzümü": {
+      "macros": [
+        3,
+        75,
+        1
+      ],
+      "allergens": []
+    },
+    "Kuru üzüm": {
+      "macros": [
+        3,
+        79,
+        1
+      ],
+      "allergens": []
+    },
+    "Kuru kayısı (sülfitsiz)": {
+      "macros": [
+        3,
+        63,
+        1
+      ],
+      "allergens": []
+    },
+    "Nar tanesi": {
+      "macros": [
+        2,
+        19,
+        1
+      ],
+      "allergens": []
+    },
+    "Vişne": {
+      "macros": [
+        1,
+        12,
+        0
+      ],
+      "allergens": []
+    },
+    "Balkabağı": {
+      "macros": [
+        1,
+        7,
+        0
+      ],
+      "allergens": []
+    },
+    "Ayva": {
+      "macros": [
+        0,
+        15,
+        0
+      ],
+      "allergens": []
+    },
+    "Üzüm suyu": {
+      "macros": [
+        0,
+        15,
+        0
+      ],
+      "allergens": []
+    },
+    "Marul": {
+      "macros": [
+        1,
+        3,
+        0
+      ],
+      "allergens": []
+    }
+  },
+  "recipes": [
+    {
+      "id": "001",
+      "name": "Mercimek Çorbası",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Çorbalar",
+      "minutes": 40,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Kırmızı mercimek",
+          "grams": 180
+        },
+        {
+          "food": "Soğan",
+          "grams": 90
+        },
+        {
+          "food": "Havuç",
+          "grams": 80
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 20
+        },
+        {
+          "food": "Su",
+          "grams": 900
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 15
+        }
+      ],
+      "steps": [
+        "Soğan ve havucu doğrayıp zeytinyağında 5 dakika çevir.",
+        "Yıkanmış mercimeği, suyu ve tuzu ekle. Mercimek dağılana kadar yaklaşık 25 dakika pişir.",
+        "Pürüzsüzleşene kadar blenderdan geçirip limonla servis et."
+      ]
+    },
+    {
+      "id": "002",
+      "name": "Ezogelin Çorbası",
+      "place": "Gaziantep",
+      "region": "Güneydoğu Anadolu",
+      "category": "Çorbalar",
+      "minutes": 50,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Kırmızı mercimek",
+          "grams": 100
+        },
+        {
+          "food": "Bulgur",
+          "grams": 35
+        },
+        {
+          "food": "Pirinç",
+          "grams": 30
+        },
+        {
+          "food": "Soğan",
+          "grams": 80
+        },
+        {
+          "food": "Domates salçası",
+          "grams": 20
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 20
+        },
+        {
+          "food": "Kuru nane",
+          "grams": 3
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        },
+        {
+          "food": "Su",
+          "grams": 950
+        }
+      ],
+      "steps": [
+        "Doğranmış soğanı tereyağında yumuşat. Salçayı ve naneyi bir dakika çevir.",
+        "Yıkanmış pirinç, bulgur ve mercimeği ekle. Su ve tuzu ilave edip taneler açılana kadar 35 dakika pişir."
+      ]
+    },
+    {
+      "id": "003",
+      "name": "Yayla Çorbası",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Çorbalar",
+      "minutes": 35,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Pirinç",
+          "grams": 50
+        },
+        {
+          "food": "Yoğurt",
+          "grams": 300
+        },
+        {
+          "food": "Buğday unu",
+          "grams": 15
+        },
+        {
+          "food": "Yumurta",
+          "grams": 50
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 15
+        },
+        {
+          "food": "Kuru nane",
+          "grams": 3
+        },
+        {
+          "food": "Su",
+          "grams": 800
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Pirinci suda yumuşayana kadar haşla.",
+        "Yoğurt, yumurta ve unu çırp. Çorba suyundan azar azar ekleyerek ılıt ve karıştırarak tencereye dök.",
+        "Karıştırarak hafifçe kaynat. Tuzunu ekle, tereyağında çevirdiğin naneyi üzerine gezdir."
+      ]
+    },
+    {
+      "id": "004",
+      "name": "Düğün Çorbası",
+      "place": "Trakya",
+      "region": "Marmara",
+      "category": "Çorbalar",
+      "minutes": 110,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Kuzu gerdan (kemiksiz)",
+          "grams": 300
+        },
+        {
+          "food": "Su",
+          "grams": 1000
+        },
+        {
+          "food": "Yoğurt",
+          "grams": 100
+        },
+        {
+          "food": "Yumurta",
+          "grams": 50
+        },
+        {
+          "food": "Buğday unu",
+          "grams": 25
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 20
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 15
+        },
+        {
+          "food": "Pul biber",
+          "grams": 2
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Gerdanı suda çatal kolayca batana kadar yaklaşık 80 dakika pişir. Eti didikle ve suyuna geri koy.",
+        "Yoğurt, yumurta, un ve limonu çırpıp sıcak et suyuyla ılıt. Karıştırarak tencereye kat.",
+        "Kısık ateşte kaynatıp tuzunu ekle. Tereyağında çevrilen pul biberi dök."
+      ]
+    },
+    {
+      "id": "005",
+      "name": "Tarhana Çorbası",
+      "place": "Uşak",
+      "region": "Ege",
+      "category": "Çorbalar",
+      "minutes": 30,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Tarhana (yoğurtlu ve unlu)",
+          "grams": 90
+        },
+        {
+          "food": "Domates salçası",
+          "grams": 20
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 15
+        },
+        {
+          "food": "Sarımsak",
+          "grams": 6
+        },
+        {
+          "food": "Su",
+          "grams": 900
+        }
+      ],
+      "steps": [
+        "Tarhanayı soğuk suyun üçte biriyle açıp 10 dakika beklet.",
+        "Yağda sarımsak ve salçayı çevir. Kalan suyla tarhanayı ekle.",
+        "Karıştırarak kaynat, koyulaşınca kısık ateşte 10 dakika pişir."
+      ]
+    },
+    {
+      "id": "006",
+      "name": "Domates Çorbası",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Çorbalar",
+      "minutes": 35,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Domates",
+          "grams": 600
+        },
+        {
+          "food": "Buğday unu",
+          "grams": 20
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 20
+        },
+        {
+          "food": "Süt",
+          "grams": 100
+        },
+        {
+          "food": "Su",
+          "grams": 400
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Unu tereyağında kokusu çıkana kadar karıştır. Rendelenmiş domatesi ekleyip 8 dakika pişir.",
+        "Suyu ekle, 15 dakika hafifçe kaynat. Blenderdan geçirip sütü ve tuzu ekle, bir taşım ısıt."
+      ]
+    },
+    {
+      "id": "007",
+      "name": "Şehriye Çorbası",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Çorbalar",
+      "minutes": 25,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Tel şehriye",
+          "grams": 70
+        },
+        {
+          "food": "Domates",
+          "grams": 220
+        },
+        {
+          "food": "Domates salçası",
+          "grams": 15
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 16
+        },
+        {
+          "food": "Su",
+          "grams": 850
+        },
+        {
+          "food": "Maydanoz",
+          "grams": 10
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Salça ve rendelenmiş domatesi yağda 4 dakika kavur.",
+        "Su kaynayınca tuz ve şehriyeyi kat. Şehriye yumuşayınca maydanozla tamamla."
+      ]
+    },
+    {
+      "id": "008",
+      "name": "Mahluta Çorbası",
+      "place": "Hatay",
+      "region": "Akdeniz",
+      "category": "Çorbalar",
+      "minutes": 45,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Kırmızı mercimek",
+          "grams": 170
+        },
+        {
+          "food": "Pirinç",
+          "grams": 40
+        },
+        {
+          "food": "Soğan",
+          "grams": 120
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 25
+        },
+        {
+          "food": "Kimyon",
+          "grams": 3
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        },
+        {
+          "food": "Su",
+          "grams": 1000
+        }
+      ],
+      "steps": [
+        "Yıkanmış pirinç ve mercimeği tuzlu suda tamamen açılana kadar pişir.",
+        "Soğanı ince doğrayıp yağda altın rengine getir. Çorbayı ezip kimyonu kat ve soğanla servis et."
+      ]
+    },
+    {
+      "id": "009",
+      "name": "Arabaşı Çorbası",
+      "place": "Yozgat",
+      "region": "İç Anadolu",
+      "category": "Çorbalar",
+      "minutes": 70,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Tavuk göğsü",
+          "grams": 350
+        },
+        {
+          "food": "Buğday unu",
+          "grams": 35
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 25
+        },
+        {
+          "food": "Biber salçası",
+          "grams": 25
+        },
+        {
+          "food": "Pul biber",
+          "grams": 5
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 25
+        },
+        {
+          "food": "Su",
+          "grams": 1050
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Tavuğu suda içi pişene kadar haşla, liflerine ayır ve suyunu sakla.",
+        "Unu tereyağında fındık rengi alana kadar kavur. Salçayı ekle ve tavuk suyuyla azar azar aç.",
+        "Tavuk, biber ve tuzu katıp 12 dakika kaynat. Limonla servis et."
+      ]
+    },
+    {
+      "id": "010",
+      "name": "Beyran",
+      "place": "Gaziantep",
+      "region": "Güneydoğu Anadolu",
+      "category": "Çorbalar",
+      "minutes": 150,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Kuzu gerdan (kemiksiz)",
+          "grams": 450
+        },
+        {
+          "food": "Pirinç",
+          "grams": 100
+        },
+        {
+          "food": "Kuyruk yağı",
+          "grams": 20
+        },
+        {
+          "food": "Sarımsak",
+          "grams": 18
+        },
+        {
+          "food": "Pul biber",
+          "grams": 8
+        },
+        {
+          "food": "Su",
+          "grams": 1250
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Gerdanı su ve tuzla liflerine ayrılana kadar yaklaşık 2 saat pişir. Eti didikle, suyunu süz.",
+        "Pirinci et suyunun bir kısmında haşla. Kuyruk yağını küçük doğrayıp tavada erit.",
+        "Pirinç, et, ezilmiş sarımsak, biber ve yağı kaselere böl. Kaynar et suyunu üzerine ekle."
+      ]
+    },
+    {
+      "id": "011",
+      "name": "Ayran Aşı",
+      "place": "Erzurum",
+      "region": "Doğu Anadolu",
+      "category": "Çorbalar",
+      "minutes": 80,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Aşurelik buğday",
+          "grams": 120
+        },
+        {
+          "food": "Haşlanmış nohut",
+          "grams": 160
+        },
+        {
+          "food": "Yoğurt",
+          "grams": 550
+        },
+        {
+          "food": "Su",
+          "grams": 650
+        },
+        {
+          "food": "Taze nane",
+          "grams": 8
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Bir gece önceden ıslatılmış buğdayı süzüp bol suda yumuşayana kadar haşla ve soğut.",
+        "Yoğurdu içme suyu ve tuzla aç. Buğday ve nohudu karıştırıp taze nane ekle, soğuk servis et."
+      ]
+    },
+    {
+      "id": "012",
+      "name": "Hanımağa Çorbası",
+      "place": "İç Anadolu",
+      "region": "İç Anadolu",
+      "category": "Çorbalar",
+      "minutes": 45,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Yumurtalı erişte",
+          "grams": 70
+        },
+        {
+          "food": "Haşlanmış nohut",
+          "grams": 100
+        },
+        {
+          "food": "Yeşil mercimek",
+          "grams": 45
+        },
+        {
+          "food": "Domates salçası",
+          "grams": 20
+        },
+        {
+          "food": "Soğan",
+          "grams": 70
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 15
+        },
+        {
+          "food": "Su",
+          "grams": 900
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Mercimeği yumuşayana kadar haşlayıp süz. Soğanı yağda çevirip salçayı ekle.",
+        "Su ve nohutla kaynat. Erişteyi ve mercimeği katıp erişte yumuşayana kadar pişir. Tuzunu ayarla."
+      ]
+    },
+    {
+      "id": "013",
+      "name": "Oğmaç Çorbası",
+      "place": "Bolu",
+      "region": "Karadeniz",
+      "category": "Çorbalar",
+      "minutes": 35,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Buğday unu",
+          "grams": 90
+        },
+        {
+          "food": "Yumurta",
+          "grams": 50
+        },
+        {
+          "food": "Soğan",
+          "grams": 80
+        },
+        {
+          "food": "Domates salçası",
+          "grams": 20
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 20
+        },
+        {
+          "food": "Su",
+          "grams": 900
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Un ve yumurtayı parmaklarınla ovarak küçük düzensiz hamur taneleri hazırla.",
+        "Doğranmış soğan ve salçayı yağda kavur. Tuz ve su ekleyip kaynat.",
+        "Hamurları serpiştirerek kat, topaklanmaması için karıştır ve 10 dakika pişir."
+      ]
+    },
+    {
+      "id": "014",
+      "name": "Karalahana Çorbası",
+      "place": "Rize",
+      "region": "Karadeniz",
+      "category": "Çorbalar",
+      "minutes": 60,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Karalahana",
+          "grams": 350
+        },
+        {
+          "food": "Haşlanmış barbunya",
+          "grams": 180
+        },
+        {
+          "food": "Mısır unu",
+          "grams": 40
+        },
+        {
+          "food": "Soğan",
+          "grams": 90
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 20
+        },
+        {
+          "food": "Pul biber",
+          "grams": 3
+        },
+        {
+          "food": "Su",
+          "grams": 900
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Lahanayı ince kıy. Soğanı yağda yumuşatıp lahanayı suyla ekle ve 30 dakika pişir.",
+        "Barbunyayı kat. Mısır ununu biraz soğuk suyla açıp çorbaya karıştır. Biber ve tuzla 10 dakika kaynat."
+      ]
+    },
+    {
+      "id": "015",
+      "name": "Tutmaç Çorbası",
+      "place": "Konya",
+      "region": "İç Anadolu",
+      "category": "Çorbalar",
+      "minutes": 50,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Yeşil mercimek",
+          "grams": 70
+        },
+        {
+          "food": "Yumurtalı erişte",
+          "grams": 75
+        },
+        {
+          "food": "Yoğurt",
+          "grams": 220
+        },
+        {
+          "food": "Buğday unu",
+          "grams": 15
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 15
+        },
+        {
+          "food": "Kuru nane",
+          "grams": 2
+        },
+        {
+          "food": "Su",
+          "grams": 900
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Mercimeği haşla. Yumuşamaya başlayınca erişteyi ekle ve pişir.",
+        "Yoğurtla unu çırpıp sıcak suyla ılıt. Karıştırarak çorbaya ekle ve hafifçe kaynat.",
+        "Tuzu ekle, naneli tereyağını dök."
+      ]
+    },
+    {
+      "id": "016",
+      "name": "Yüksük Çorbası",
+      "place": "Adana",
+      "region": "Akdeniz",
+      "category": "Çorbalar",
+      "minutes": 35,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Kıymalı mantı",
+          "grams": 250
+        },
+        {
+          "food": "Haşlanmış nohut",
+          "grams": 160
+        },
+        {
+          "food": "Domates salçası",
+          "grams": 25
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 20
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 20
+        },
+        {
+          "food": "Su",
+          "grams": 850
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Tereyağında salçayı kavur. Su ve nohudu ekleyip kaynat.",
+        "Mantıları ekle ve hamuru yumuşayıp içi pişene dek kaynat. Tuz ve limon suyuyla tamamla."
+      ]
+    },
+    {
+      "id": "017",
+      "name": "Adana Kebap",
+      "place": "Adana",
+      "region": "Akdeniz",
+      "category": "Et yemekleri",
+      "minutes": 55,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Kuzu kıyma",
+          "grams": 550
+        },
+        {
+          "food": "Kuyruk yağı",
+          "grams": 60
+        },
+        {
+          "food": "Kırmızı biber",
+          "grams": 25
+        },
+        {
+          "food": "Pul biber",
+          "grams": 6
+        },
+        {
+          "food": "Tuz",
+          "grams": 5
+        }
+      ],
+      "steps": [
+        "Biberi ince kıyıp suyunu sık. Kıyma, ince çekilmiş kuyruk yağı, kırmızı biber, tuz ve pul biberi yoğur.",
+        "Harcı 20 dakika soğut. Islak elle geniş metal şişlere eşit kalınlıkta bastır.",
+        "Sıcak ızgarada sık çevirerek kıymanın içi tamamen pişene kadar kızart."
+      ]
+    },
+    {
+      "id": "018",
+      "name": "Urfa Kebap",
+      "place": "Şanlıurfa",
+      "region": "Güneydoğu Anadolu",
+      "category": "Et yemekleri",
+      "minutes": 55,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Kuzu kıyma",
+          "grams": 560
+        },
+        {
+          "food": "Kuyruk yağı",
+          "grams": 60
+        },
+        {
+          "food": "Karabiber",
+          "grams": 3
+        },
+        {
+          "food": "Tuz",
+          "grams": 5
+        }
+      ],
+      "steps": [
+        "Kıymayı ince çekilmiş kuyruk yağı, tuz ve karabiberle yapışkanlaşana kadar yoğur.",
+        "Soğukta 20 dakika dinlendir. Geniş şişlere elini ıslatarak yay.",
+        "Sıcak ızgarada dört yüzünü çevirerek içi pişene kadar tut."
+      ]
+    },
+    {
+      "id": "019",
+      "name": "Ev Usulü İskender",
+      "place": "Bursa",
+      "region": "Marmara",
+      "category": "Et yemekleri",
+      "minutes": 45,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Dana kuşbaşı",
+          "grams": 500
+        },
+        {
+          "food": "Pide",
+          "grams": 260
+        },
+        {
+          "food": "Yoğurt",
+          "grams": 200
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 40
+        },
+        {
+          "food": "Domates salçası",
+          "grams": 45
+        },
+        {
+          "food": "Su",
+          "grams": 170
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Eti çok ince yapraklar halinde kes. Kızgın tavada azar azar mühürleyip içini pişir ve tuzla.",
+        "Pideyi küp kesip kızart. Salçayı tereyağının yarısıyla kavurup suyla aç ve koyulaştır.",
+        "Pidenin üzerine sos ve eti yerleştir. Kalan kızgın tereyağını gezdirip yanında yoğurt sun."
+      ]
+    },
+    {
+      "id": "020",
+      "name": "İnegöl Köfte",
+      "place": "Bursa",
+      "region": "Marmara",
+      "category": "Et yemekleri",
+      "minutes": 45,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Dana kıyma",
+          "grams": 550
+        },
+        {
+          "food": "Soğan",
+          "grams": 75
+        },
+        {
+          "food": "Karbonat",
+          "grams": 2
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Kıymayı rendelenip suyu sıkılmış soğan, karbonat ve tuzla iyice yoğur.",
+        "Buzdolabında en az 2 saat dinlendir. Parmak uzunluğunda silindirler yap.",
+        "Izgara tavada çevirerek ortasına kadar pişir."
+      ]
+    },
+    {
+      "id": "021",
+      "name": "İzmir Köfte",
+      "place": "İzmir",
+      "region": "Ege",
+      "category": "Et yemekleri",
+      "minutes": 65,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Dana kıyma",
+          "grams": 420
+        },
+        {
+          "food": "Soğan",
+          "grams": 80
+        },
+        {
+          "food": "Galeta unu",
+          "grams": 35
+        },
+        {
+          "food": "Maydanoz",
+          "grams": 10
+        },
+        {
+          "food": "Kimyon",
+          "grams": 3
+        },
+        {
+          "food": "Patates",
+          "grams": 450
+        },
+        {
+          "food": "Domates",
+          "grams": 200
+        },
+        {
+          "food": "Domates salçası",
+          "grams": 20
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 20
+        },
+        {
+          "food": "Su",
+          "grams": 180
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Kıyma, rendelenmiş soğan, galeta unu, maydanoz, kimyon ve tuzun yarısını yoğurup uzun köfteler yap.",
+        "Patatesleri elma dilim doğra. Köfte, patates ve dilimlenmiş domatesleri tepsiye diz.",
+        "Salça, yağ, kalan tuz ve suyu karıştırıp dök. 200 °C fırında patates ve köfteler pişene kadar yaklaşık 40 dakika tut."
+      ]
+    },
+    {
+      "id": "022",
+      "name": "Tekirdağ Köftesi",
+      "place": "Tekirdağ",
+      "region": "Marmara",
+      "category": "Et yemekleri",
+      "minutes": 45,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Dana kıyma",
+          "grams": 500
+        },
+        {
+          "food": "Soğan",
+          "grams": 70
+        },
+        {
+          "food": "Ekmek",
+          "grams": 45
+        },
+        {
+          "food": "Sarımsak",
+          "grams": 5
+        },
+        {
+          "food": "Kimyon",
+          "grams": 3
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Ekmek içini ıslatıp sık. Soğan ve sarımsağı rendeleyip kıymaya ekle.",
+        "Ekmek, kimyon ve tuzla yoğur, buzdolabında 1 saat dinlendir. İnce uzun köfteler yap.",
+        "Döküm tavada çevirerek içi pişene kadar kızart."
+      ]
+    },
+    {
+      "id": "023",
+      "name": "Akçaabat Köftesi",
+      "place": "Trabzon",
+      "region": "Karadeniz",
+      "category": "Et yemekleri",
+      "minutes": 40,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Dana kıyma",
+          "grams": 520
+        },
+        {
+          "food": "Ekmek",
+          "grams": 70
+        },
+        {
+          "food": "Sarımsak",
+          "grams": 10
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Ekmeği ufala. Ezilmiş sarımsak ve tuzla birlikte kıymaya yedir.",
+        "Harcı buzdolabında 15 dakika beklet. Cevizden büyük parçaları yassı oval şekillendir.",
+        "İyice ısınmış ızgarada iki yüzünü kızartıp içini pişir."
+      ]
+    },
+    {
+      "id": "024",
+      "name": "Sivas Köftesi",
+      "place": "Sivas",
+      "region": "İç Anadolu",
+      "category": "Et yemekleri",
+      "minutes": 30,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Dana kıyma",
+          "grams": 600
+        },
+        {
+          "food": "Tuz",
+          "grams": 5
+        }
+      ],
+      "steps": [
+        "Orta yağlı kıymayı tuzla uzun süre yoğur. Üzeri kapalı olarak buzdolabında gece dinlendir.",
+        "Islak elle ince yuvarlak köfteler hazırla. Yüksek ateşte iki yüzünü mühürleyip içini pişir."
+      ]
+    },
+    {
+      "id": "025",
+      "name": "Kadınbudu Köfte",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Et yemekleri",
+      "minutes": 55,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Dana kıyma",
+          "grams": 400
+        },
+        {
+          "food": "Pirinç",
+          "grams": 65
+        },
+        {
+          "food": "Soğan",
+          "grams": 80
+        },
+        {
+          "food": "Yumurta",
+          "grams": 100
+        },
+        {
+          "food": "Buğday unu",
+          "grams": 45
+        },
+        {
+          "food": "Ayçiçek yağı",
+          "grams": 40
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        },
+        {
+          "food": "Karabiber",
+          "grams": 2
+        }
+      ],
+      "steps": [
+        "Pirinci haşlayıp süz. Soğanla kıymanın yarısını kavur, soğut.",
+        "Kalan çiğ kıymayı pirinç, pişmiş harç, tuz, karabiber ve yumurtanın yarısıyla yoğur. Oval köfteler yap.",
+        "Una ve kalan çırpılmış yumurtaya bulayıp tavada yağla, çevirerek içini tamamen pişir."
+      ]
+    },
+    {
+      "id": "026",
+      "name": "Hasanpaşa Köftesi",
+      "place": "İstanbul",
+      "region": "Marmara",
+      "category": "Et yemekleri",
+      "minutes": 65,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Dana kıyma",
+          "grams": 420
+        },
+        {
+          "food": "Soğan",
+          "grams": 70
+        },
+        {
+          "food": "Galeta unu",
+          "grams": 35
+        },
+        {
+          "food": "Patates",
+          "grams": 400
+        },
+        {
+          "food": "Süt",
+          "grams": 55
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 20
+        },
+        {
+          "food": "Kaşar peyniri",
+          "grams": 55
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Patatesi haşla, süt ve tereyağıyla ez. Kıymayı rendelenmiş soğan, galeta ve tuzla yoğur.",
+        "Köfteleri çanak gibi şekillendir. 200 °C fırında 20 dakika pişir.",
+        "İçlerine püre doldur ve kaşar serp. Üstü kızarana ve köfte pişene kadar 10–15 dakika daha fırınla."
+      ]
+    },
+    {
+      "id": "027",
+      "name": "Hünkâr Beğendi",
+      "place": "İstanbul",
+      "region": "Marmara",
+      "category": "Et yemekleri",
+      "minutes": 80,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Kuzu kuşbaşı",
+          "grams": 450
+        },
+        {
+          "food": "Patlıcan",
+          "grams": 650
+        },
+        {
+          "food": "Soğan",
+          "grams": 85
+        },
+        {
+          "food": "Domates",
+          "grams": 170
+        },
+        {
+          "food": "Süt",
+          "grams": 180
+        },
+        {
+          "food": "Buğday unu",
+          "grams": 25
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 35
+        },
+        {
+          "food": "Kaşar peyniri",
+          "grams": 55
+        },
+        {
+          "food": "Su",
+          "grams": 200
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Et ve soğanı yağın yarısıyla kavur. Domates, tuz ve su ekleyip et yumuşayana kadar kapalı pişir.",
+        "Patlıcanları közleyip soy ve ince kıy. Kalan yağla unu kavurup sütü azar azar ekle.",
+        "Sosa patlıcanı ve rendelenmiş kaşarı karıştır. Tabağa yayıp etle tamamla."
+      ]
+    },
+    {
+      "id": "028",
+      "name": "Ali Nazik",
+      "place": "Gaziantep",
+      "region": "Güneydoğu Anadolu",
+      "category": "Et yemekleri",
+      "minutes": 45,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Dana kıyma",
+          "grams": 400
+        },
+        {
+          "food": "Patlıcan",
+          "grams": 650
+        },
+        {
+          "food": "Süzme yoğurt",
+          "grams": 300
+        },
+        {
+          "food": "Sarımsak",
+          "grams": 10
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 25
+        },
+        {
+          "food": "Biber salçası",
+          "grams": 15
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Patlıcanları közleyip kabuklarını soy. İnce kıyıp ılıt.",
+        "Sarımsaklı yoğurtla patlıcanı ve tuzun yarısını karıştır. Kıymayı tereyağında iyice kavur.",
+        "Salça ve kalan tuzu kıymaya ekleyip birkaç dakika çevir. Yoğurtlu patlıcanın üzerine paylaştır."
+      ]
+    },
+    {
+      "id": "029",
+      "name": "Kâğıt Kebabı",
+      "place": "Hatay",
+      "region": "Akdeniz",
+      "category": "Et yemekleri",
+      "minutes": 45,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Kuzu kıyma",
+          "grams": 500
+        },
+        {
+          "food": "Kırmızı biber",
+          "grams": 90
+        },
+        {
+          "food": "Maydanoz",
+          "grams": 15
+        },
+        {
+          "food": "Sarımsak",
+          "grams": 10
+        },
+        {
+          "food": "Domates",
+          "grams": 180
+        },
+        {
+          "food": "Sivri biber",
+          "grams": 70
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Kırmızı biber, maydanoz ve sarımsağı ince kıyıp kıyma ve tuzla yoğur.",
+        "Dört yağlı kâğıda ince yuvarlaklar halinde yay. Domates ve sivri biber dilimlerini kenarlara diz.",
+        "210 °C fırında et ortasına kadar pişip kenarı hafif kızarana kadar yaklaşık 25 dakika pişir."
+      ]
+    },
+    {
+      "id": "030",
+      "name": "Orman Kebabı",
+      "place": "Bolu",
+      "region": "Karadeniz",
+      "category": "Et yemekleri",
+      "minutes": 80,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Kuzu kuşbaşı",
+          "grams": 450
+        },
+        {
+          "food": "Patates",
+          "grams": 260
+        },
+        {
+          "food": "Havuç",
+          "grams": 150
+        },
+        {
+          "food": "Bezelye",
+          "grams": 150
+        },
+        {
+          "food": "Soğan",
+          "grams": 90
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 22
+        },
+        {
+          "food": "Su",
+          "grams": 300
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Eti tereyağında suyunu çekene kadar çevir. Soğan, su ve tuzla kapağı kapalı 35 dakika pişir.",
+        "Küp patates, havuç ve bezelyeyi kat. Sebzeler ve et yumuşayana kadar kısık ateşte pişir."
+      ]
+    },
+    {
+      "id": "031",
+      "name": "Tas Kebabı",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Et yemekleri",
+      "minutes": 95,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Dana kuşbaşı",
+          "grams": 550
+        },
+        {
+          "food": "Soğan",
+          "grams": 140
+        },
+        {
+          "food": "Domates salçası",
+          "grams": 25
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 25
+        },
+        {
+          "food": "Domates",
+          "grams": 150
+        },
+        {
+          "food": "Su",
+          "grams": 300
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Eti geniş tencerede tereyağıyla kavur. İnce doğranmış soğanı ekleyip yumuşat.",
+        "Salçayı kavur, küp domates, sıcak su ve tuzu ekle. Kapağı kapalı olarak et lif lif ayrılana kadar yaklaşık 70 dakika pişir."
+      ]
+    },
+    {
+      "id": "032",
+      "name": "Etli Güveç",
+      "place": "Nevşehir",
+      "region": "İç Anadolu",
+      "category": "Et yemekleri",
+      "minutes": 110,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Kuzu kuşbaşı",
+          "grams": 450
+        },
+        {
+          "food": "Patlıcan",
+          "grams": 250
+        },
+        {
+          "food": "Patates",
+          "grams": 200
+        },
+        {
+          "food": "Domates",
+          "grams": 180
+        },
+        {
+          "food": "Soğan",
+          "grams": 100
+        },
+        {
+          "food": "Sivri biber",
+          "grams": 80
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 20
+        },
+        {
+          "food": "Su",
+          "grams": 120
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Fırın kabının tabanına yağı ve kuşbaşı eti yerleştir. Üzerine iri kesilmiş soğan, patates, patlıcan, biber ve domatesi diz.",
+        "Tuz ve suyu ekleyip kapağını kapat. 180 °C fırında et ve sebzeler yumuşayana kadar yaklaşık 90 dakika pişir."
+      ]
+    },
+    {
+      "id": "033",
+      "name": "Zeytinyağlı Enginar",
+      "place": "İzmir",
+      "region": "Ege",
+      "category": "Sebze yemekleri",
+      "minutes": 50,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Enginar çanağı",
+          "grams": 480
+        },
+        {
+          "food": "Patates",
+          "grams": 140
+        },
+        {
+          "food": "Havuç",
+          "grams": 90
+        },
+        {
+          "food": "Bezelye",
+          "grams": 100
+        },
+        {
+          "food": "Soğan",
+          "grams": 80
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 35
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 30
+        },
+        {
+          "food": "Su",
+          "grams": 250
+        },
+        {
+          "food": "Dereotu",
+          "grams": 5
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Soğan, patates ve havucu küçük küp doğra. Yağda soğanı çevir, havuç, patates ve bezelyeyi ekle.",
+        "Enginarları tencereye dizip harcı içlerine doldur. Limonlu tuzlu suyla kapalı olarak 30 dakika pişir. Dereotu serp ve ılık sun."
+      ]
+    },
+    {
+      "id": "034",
+      "name": "Zeytinyağlı Yaprak Sarma",
+      "place": "Tokat",
+      "region": "Karadeniz",
+      "category": "Sebze yemekleri",
+      "minutes": 90,
+      "servings": 6,
+      "ingredients": [
+        {
+          "food": "Asma yaprağı",
+          "grams": 300
+        },
+        {
+          "food": "Pirinç",
+          "grams": 200
+        },
+        {
+          "food": "Soğan",
+          "grams": 160
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 40
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 25
+        },
+        {
+          "food": "Dereotu",
+          "grams": 10
+        },
+        {
+          "food": "Kuru nane",
+          "grams": 3
+        },
+        {
+          "food": "Su",
+          "grams": 380
+        }
+      ],
+      "steps": [
+        "Salamura yaprağı suda bekletip tuzunu al. Soğanı yağın yarısında çevir, pirinç, dereotu ve naneyi kat.",
+        "Yaprakların damarlı tarafına az iç koy. Yanları kapatıp ince rulolar sar.",
+        "Tencereye sık diz, kalan yağ, limon ve suyu ekle. Üzerine tabak kapatıp pirinç yumuşayana kadar yaklaşık 40 dakika pişir."
+      ]
+    },
+    {
+      "id": "035",
+      "name": "Biber Dolması",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Sebze yemekleri",
+      "minutes": 65,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Dolmalık biber",
+          "grams": 600
+        },
+        {
+          "food": "Pirinç",
+          "grams": 180
+        },
+        {
+          "food": "Soğan",
+          "grams": 130
+        },
+        {
+          "food": "Domates",
+          "grams": 200
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 35
+        },
+        {
+          "food": "Maydanoz",
+          "grams": 15
+        },
+        {
+          "food": "Kuru nane",
+          "grams": 3
+        },
+        {
+          "food": "Su",
+          "grams": 300
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Biberleri oy. Pirinci, ince doğranmış soğan, domatesin yarısı, maydanoz, nane, yağ ve tuzla karıştır.",
+        "Biberlere gevşekçe doldur, domates dilimiyle kapat. Dik dizip suyu kenardan ekle.",
+        "Kapalı tencerede biber ve pirinç yumuşayana kadar yaklaşık 40 dakika pişir."
+      ]
+    },
+    {
+      "id": "036",
+      "name": "İmam Bayıldı",
+      "place": "Ege",
+      "region": "Ege",
+      "category": "Sebze yemekleri",
+      "minutes": 70,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Patlıcan",
+          "grams": 700
+        },
+        {
+          "food": "Soğan",
+          "grams": 300
+        },
+        {
+          "food": "Domates",
+          "grams": 300
+        },
+        {
+          "food": "Sarımsak",
+          "grams": 15
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 50
+        },
+        {
+          "food": "Maydanoz",
+          "grams": 10
+        },
+        {
+          "food": "Su",
+          "grams": 100
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Patlıcanları alacalı soy, boyuna çizip yağın yarısını sür. 200 °C fırında 25 dakika yumuşat.",
+        "Piyazlık soğanı kalan yağda çevir, sarımsak, domates ve tuzla pişir. Maydanozu kat.",
+        "Patlıcanların ortasını açıp içi paylaştır. Suyu tepsiye ekleyip 20 dakika daha fırınla."
+      ]
+    },
+    {
+      "id": "037",
+      "name": "Karnıyarık",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Sebze yemekleri",
+      "minutes": 70,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Patlıcan",
+          "grams": 700
+        },
+        {
+          "food": "Dana kıyma",
+          "grams": 280
+        },
+        {
+          "food": "Soğan",
+          "grams": 90
+        },
+        {
+          "food": "Domates",
+          "grams": 200
+        },
+        {
+          "food": "Sivri biber",
+          "grams": 60
+        },
+        {
+          "food": "Domates salçası",
+          "grams": 20
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 30
+        },
+        {
+          "food": "Su",
+          "grams": 150
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Alacalı soyulmuş patlıcanları boyuna çizip yağla. 200 °C fırında yumuşat.",
+        "Kalan yağda kıyma, soğan ve biberi kavur. Domates ve tuz ekleyip suyunu çektir.",
+        "Patlıcanları açıp harcı doldur. Salçalı suyu kenardan döküp 20 dakika fırınla."
+      ]
+    },
+    {
+      "id": "038",
+      "name": "Zeytinyağlı Taze Fasulye",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Sebze yemekleri",
+      "minutes": 55,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Taze fasulye",
+          "grams": 650
+        },
+        {
+          "food": "Soğan",
+          "grams": 140
+        },
+        {
+          "food": "Domates",
+          "grams": 300
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 40
+        },
+        {
+          "food": "Su",
+          "grams": 120
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Fasulyeleri ayıkla ve ikiye böl. Soğanı yağda yumuşatıp fasulyeyi ilave et.",
+        "Küp domates, tuz ve az su ekle. Kapağı kapalı, fasulye yumuşayana kadar kısık ateşte pişir. Dinlendirerek servis et."
+      ]
+    },
+    {
+      "id": "039",
+      "name": "Barbunya Pilaki",
+      "place": "İstanbul",
+      "region": "Marmara",
+      "category": "Sebze yemekleri",
+      "minutes": 45,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Haşlanmış barbunya",
+          "grams": 500
+        },
+        {
+          "food": "Havuç",
+          "grams": 120
+        },
+        {
+          "food": "Soğan",
+          "grams": 100
+        },
+        {
+          "food": "Domates",
+          "grams": 180
+        },
+        {
+          "food": "Sarımsak",
+          "grams": 8
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 35
+        },
+        {
+          "food": "Su",
+          "grams": 250
+        },
+        {
+          "food": "Maydanoz",
+          "grams": 12
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Soğan, sarımsak ve havucu doğrayıp yağda çevir. Rendelenmiş domatesi ekle.",
+        "Barbunya, su ve tuzla havuç yumuşayana kadar kısık ateşte pişir. Soğuyunca maydanoz serp."
+      ]
+    },
+    {
+      "id": "040",
+      "name": "Pirinçli Pırasa",
+      "place": "Trakya",
+      "region": "Marmara",
+      "category": "Sebze yemekleri",
+      "minutes": 45,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Pırasa",
+          "grams": 600
+        },
+        {
+          "food": "Havuç",
+          "grams": 150
+        },
+        {
+          "food": "Pirinç",
+          "grams": 55
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 35
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 30
+        },
+        {
+          "food": "Su",
+          "grams": 260
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Pırasayı yıka, verev doğra. Havuç dilimlerini yağda çevirip pırasayı ekle.",
+        "Yıkanmış pirinci, limon suyu, su ve tuzu ekle. Kapalı tencerede sebzeler yumuşayana kadar yaklaşık 30 dakika pişir."
+      ]
+    },
+    {
+      "id": "041",
+      "name": "Portakallı Kereviz",
+      "place": "Ege",
+      "region": "Ege",
+      "category": "Sebze yemekleri",
+      "minutes": 50,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Kereviz",
+          "grams": 600
+        },
+        {
+          "food": "Havuç",
+          "grams": 130
+        },
+        {
+          "food": "Soğan",
+          "grams": 100
+        },
+        {
+          "food": "Portakal suyu",
+          "grams": 180
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 25
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 35
+        },
+        {
+          "food": "Su",
+          "grams": 100
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Kerevizi soyup kalın dilimle ve limonla ov. Kazanda soğan ve havucu yağda çevir.",
+        "Kereviz, portakal suyu, tuz ve suyu ekle. Kapalı tencerede kerevize çatal rahatça batana kadar pişir."
+      ]
+    },
+    {
+      "id": "042",
+      "name": "Bamya Yemeği",
+      "place": "Amasya",
+      "region": "Karadeniz",
+      "category": "Sebze yemekleri",
+      "minutes": 45,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Bamya",
+          "grams": 450
+        },
+        {
+          "food": "Domates",
+          "grams": 250
+        },
+        {
+          "food": "Soğan",
+          "grams": 90
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 25
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 30
+        },
+        {
+          "food": "Su",
+          "grams": 180
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Bamyaları yıka, tepelerini koni biçiminde ayıkla. Soğanı yağda çevir, domatesi kat.",
+        "Su, tuz ve limon kaynayınca bamyayı ekle. Fazla karıştırmadan kısık ateşte 20–25 dakika pişir."
+      ]
+    },
+    {
+      "id": "043",
+      "name": "Şakşuka",
+      "place": "Antalya",
+      "region": "Akdeniz",
+      "category": "Sebze yemekleri",
+      "minutes": 45,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Patlıcan",
+          "grams": 400
+        },
+        {
+          "food": "Kabak",
+          "grams": 170
+        },
+        {
+          "food": "Sivri biber",
+          "grams": 100
+        },
+        {
+          "food": "Domates",
+          "grams": 300
+        },
+        {
+          "food": "Sarımsak",
+          "grams": 10
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 45
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Patlıcan ve kabağı küp, biberleri iri doğra. Yağın büyük kısmıyla harmanlayıp 220 °C fırında kızart.",
+        "Kalan yağda sarımsağı çevir. Rendelenmiş domates ve tuzla sosu koyulaştırıp sebzelerin üzerine dök."
+      ]
+    },
+    {
+      "id": "044",
+      "name": "Kabak Mücver",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Sebze yemekleri",
+      "minutes": 30,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Kabak",
+          "grams": 500
+        },
+        {
+          "food": "Yumurta",
+          "grams": 100
+        },
+        {
+          "food": "Buğday unu",
+          "grams": 70
+        },
+        {
+          "food": "Beyaz peynir",
+          "grams": 70
+        },
+        {
+          "food": "Dereotu",
+          "grams": 15
+        },
+        {
+          "food": "Taze soğan",
+          "grams": 30
+        },
+        {
+          "food": "Ayçiçek yağı",
+          "grams": 30
+        },
+        {
+          "food": "Tuz",
+          "grams": 2
+        }
+      ],
+      "steps": [
+        "Kabağı rendele, suyunu iyice sık. Yumurta, un, ezilmiş peynir, kıyılmış otlar ve tuzla karıştır.",
+        "Yağlanmış sıcak tavaya kaşıkla ince parçalar bırak. Her iki yüzünü kızartıp ortası pişince al."
+      ]
+    },
+    {
+      "id": "045",
+      "name": "Patlıcan Musakka",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Sebze yemekleri",
+      "minutes": 65,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Patlıcan",
+          "grams": 650
+        },
+        {
+          "food": "Dana kıyma",
+          "grams": 300
+        },
+        {
+          "food": "Soğan",
+          "grams": 100
+        },
+        {
+          "food": "Domates",
+          "grams": 220
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 30
+        },
+        {
+          "food": "Domates salçası",
+          "grams": 15
+        },
+        {
+          "food": "Su",
+          "grams": 150
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Patlıcanları halka kesip yağın yarısıyla 210 °C fırında kızart.",
+        "Kıyma ve soğanı kalan yağda kavur. Salça, domates ve tuzu ekle.",
+        "Patlıcanları fırın kabına yay, harcı üzerine dök. Suyu ekleyip 190 °C fırında 20 dakika pişir."
+      ]
+    },
+    {
+      "id": "046",
+      "name": "Kapuska",
+      "place": "Trakya",
+      "region": "Marmara",
+      "category": "Sebze yemekleri",
+      "minutes": 55,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Lahana",
+          "grams": 700
+        },
+        {
+          "food": "Soğan",
+          "grams": 110
+        },
+        {
+          "food": "Pirinç",
+          "grams": 35
+        },
+        {
+          "food": "Domates salçası",
+          "grams": 25
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 30
+        },
+        {
+          "food": "Su",
+          "grams": 350
+        },
+        {
+          "food": "Pul biber",
+          "grams": 3
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Soğan ve salçayı yağda kavur. İnce kıyılmış lahanayı ekleyip hacmi azalıncaya kadar çevir.",
+        "Pirinç, su, biber ve tuzu ekle. Kapalı tencerede pirinç ve lahana yumuşayana kadar pişir."
+      ]
+    },
+    {
+      "id": "047",
+      "name": "Pirinçli Ispanak",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Sebze yemekleri",
+      "minutes": 35,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Ispanak",
+          "grams": 650
+        },
+        {
+          "food": "Pirinç",
+          "grams": 65
+        },
+        {
+          "food": "Soğan",
+          "grams": 100
+        },
+        {
+          "food": "Domates salçası",
+          "grams": 20
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 25
+        },
+        {
+          "food": "Yoğurt",
+          "grams": 180
+        },
+        {
+          "food": "Su",
+          "grams": 200
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Ispanağı iyice yıka ve iri doğra. Soğanla salçayı yağda çevir.",
+        "Ispanak, pirinç, tuz ve suyu ekle. Kısık ateşte pirinç yumuşayana kadar pişirip yoğurtla servis et."
+      ]
+    },
+    {
+      "id": "048",
+      "name": "Pazı Sarması",
+      "place": "Karadeniz",
+      "region": "Karadeniz",
+      "category": "Sebze yemekleri",
+      "minutes": 70,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Pazı",
+          "grams": 450
+        },
+        {
+          "food": "Pirinç",
+          "grams": 150
+        },
+        {
+          "food": "Dana kıyma",
+          "grams": 150
+        },
+        {
+          "food": "Soğan",
+          "grams": 90
+        },
+        {
+          "food": "Domates salçası",
+          "grams": 20
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 20
+        },
+        {
+          "food": "Su",
+          "grams": 350
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Pazı yapraklarını kısa süre kaynar suya batır, soğutup kalın damarlarını incelt.",
+        "Pirinç, kıyma, kıyılmış soğan, tuz ve salçanın yarısını karıştır. Yapraklara paylaştırıp sar.",
+        "Tencereye diz, kalan salçayı su ve yağla açıp ekle. Üzerine tabak kapatıp içi pişene kadar 40 dakika pişir."
+      ]
+    },
+    {
+      "id": "049",
+      "name": "Kuru Fasulye",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Tahıl ve bakliyat",
+      "minutes": 40,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Haşlanmış kuru fasulye",
+          "grams": 650
+        },
+        {
+          "food": "Soğan",
+          "grams": 120
+        },
+        {
+          "food": "Domates salçası",
+          "grams": 35
+        },
+        {
+          "food": "Biber salçası",
+          "grams": 15
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 30
+        },
+        {
+          "food": "Su",
+          "grams": 450
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Soğanı küçük doğra, tereyağında pembeleştir. İki salçayı da ekleyip bir dakika kavur.",
+        "Fasulye, sıcak su ve tuzu kat. Kısık ateşte sos bağlanana kadar yaklaşık 25 dakika pişir."
+      ]
+    },
+    {
+      "id": "050",
+      "name": "Nohut Yemeği",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Tahıl ve bakliyat",
+      "minutes": 40,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Haşlanmış nohut",
+          "grams": 650
+        },
+        {
+          "food": "Soğan",
+          "grams": 110
+        },
+        {
+          "food": "Domates salçası",
+          "grams": 30
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 25
+        },
+        {
+          "food": "Su",
+          "grams": 350
+        },
+        {
+          "food": "Kimyon",
+          "grams": 3
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Küp soğanı yağda çevir, salçayı kavur. Nohut ve suyu ekle.",
+        "Kapağı kapalı 25 dakika pişir. Kimyon ve tuzu ekleyip kısa süre dinlendir."
+      ]
+    },
+    {
+      "id": "051",
+      "name": "Yeşil Mercimek Yemeği",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Tahıl ve bakliyat",
+      "minutes": 50,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Yeşil mercimek",
+          "grams": 250
+        },
+        {
+          "food": "Soğan",
+          "grams": 100
+        },
+        {
+          "food": "Domates",
+          "grams": 160
+        },
+        {
+          "food": "Domates salçası",
+          "grams": 20
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 25
+        },
+        {
+          "food": "Su",
+          "grams": 650
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Soğanı yağda yumuşat. Salça ve doğranmış domatesle 4 dakika çevir.",
+        "Yıkanmış mercimeği ve suyu ekle. Mercimek yumuşayana kadar kapalı pişirip tuzla."
+      ]
+    },
+    {
+      "id": "052",
+      "name": "Meyhane Pilavı",
+      "place": "Gaziantep",
+      "region": "Güneydoğu Anadolu",
+      "category": "Tahıl ve bakliyat",
+      "minutes": 35,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Bulgur",
+          "grams": 240
+        },
+        {
+          "food": "Sivri biber",
+          "grams": 110
+        },
+        {
+          "food": "Domates",
+          "grams": 200
+        },
+        {
+          "food": "Soğan",
+          "grams": 90
+        },
+        {
+          "food": "Biber salçası",
+          "grams": 20
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 25
+        },
+        {
+          "food": "Su",
+          "grams": 430
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Doğranmış soğan ve biberi yağda kavur. Salça ve küp domatesi ekle.",
+        "Bulguru, sıcak suyu ve tuzu kat. Kısık ateşte suyunu çektir. Kapağın altında 10 dakika dinlendir."
+      ]
+    },
+    {
+      "id": "053",
+      "name": "Şehriyeli Pirinç Pilavı",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Tahıl ve bakliyat",
+      "minutes": 35,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Pirinç",
+          "grams": 220
+        },
+        {
+          "food": "Tel şehriye",
+          "grams": 35
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 30
+        },
+        {
+          "food": "Su",
+          "grams": 370
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Pirinci suyu berraklaşana kadar yıka ve süz. Şehriyeyi tereyağında altın rengi alana kadar kavur.",
+        "Pirinci ekleyip çevir. Sıcak su ve tuzu ekleyip kısık ateşte suyunu çektir. 10 dakika demlendir."
+      ]
+    },
+    {
+      "id": "054",
+      "name": "Hamsili Pilav",
+      "place": "Trabzon",
+      "region": "Karadeniz",
+      "category": "Tahıl ve bakliyat",
+      "minutes": 75,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Hamsi (ayıklanmış)",
+          "grams": 600
+        },
+        {
+          "food": "Pirinç",
+          "grams": 190
+        },
+        {
+          "food": "Soğan",
+          "grams": 100
+        },
+        {
+          "food": "Kuş üzümü",
+          "grams": 25
+        },
+        {
+          "food": "Çam fıstığı",
+          "grams": 15
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 30
+        },
+        {
+          "food": "Su",
+          "grams": 270
+        },
+        {
+          "food": "Yenibahar",
+          "grams": 3
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Soğan ve fıstığı yağın yarısında çevir. Pirinç, üzüm, baharat, tuz ve suyu ekle, suyunu çektir.",
+        "Kılçıksız hamsileri yağlanmış kaba derileri dışa bakacak şekilde sık diz. İçine pilavı koy ve üzerini hamsiyle ört.",
+        "Kalan yağı gezdirip 200 °C fırında balıklar pişip kızarana kadar yaklaşık 25 dakika tut."
+      ]
+    },
+    {
+      "id": "055",
+      "name": "Perde Pilavı",
+      "place": "Siirt",
+      "region": "Güneydoğu Anadolu",
+      "category": "Tahıl ve bakliyat",
+      "minutes": 95,
+      "servings": 6,
+      "ingredients": [
+        {
+          "food": "Pirinç",
+          "grams": 240
+        },
+        {
+          "food": "Tavuk göğsü",
+          "grams": 250
+        },
+        {
+          "food": "Buğday unu",
+          "grams": 180
+        },
+        {
+          "food": "Yumurta",
+          "grams": 50
+        },
+        {
+          "food": "Yoğurt",
+          "grams": 55
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 60
+        },
+        {
+          "food": "Badem",
+          "grams": 40
+        },
+        {
+          "food": "Kuş üzümü",
+          "grams": 20
+        },
+        {
+          "food": "Su",
+          "grams": 600
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Tavuğu haşlayıp didikle. Pirinci yağın yarısında çevir, üzüm, tuz ve sıcak tavuk suyuyla suyunu çekene kadar pişirip tavukla karıştır.",
+        "Un, yumurta, yoğurt ve kalan yağdan yumuşak hamur yoğur. Yağlanmış kaba badem diz, açtığın hamuru kenardan sarkıtarak yerleştir.",
+        "Pilavı doldurup hamuru kapat. 185 °C fırında kabuk kızarana kadar yaklaşık 35 dakika pişir, dinlendirip ters çevir."
+      ]
+    },
+    {
+      "id": "056",
+      "name": "İç Pilav",
+      "place": "İstanbul",
+      "region": "Marmara",
+      "category": "Tahıl ve bakliyat",
+      "minutes": 45,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Pirinç",
+          "grams": 230
+        },
+        {
+          "food": "Ciğer",
+          "grams": 90
+        },
+        {
+          "food": "Soğan",
+          "grams": 90
+        },
+        {
+          "food": "Çam fıstığı",
+          "grams": 25
+        },
+        {
+          "food": "Kuş üzümü",
+          "grams": 30
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 30
+        },
+        {
+          "food": "Su",
+          "grams": 360
+        },
+        {
+          "food": "Yenibahar",
+          "grams": 3
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Fıstık ve soğanı tereyağında çevir. Küçük kesilmiş ciğeri ekle ve kavur.",
+        "Pirinci ve üzümü ekleyip sıcak su, tuz, yenibaharla kısık ateşte pişir. Suyu çekilince 10 dakika dinlendir."
+      ]
+    },
+    {
+      "id": "057",
+      "name": "Tavuklu Keşkek",
+      "place": "Amasya",
+      "region": "Karadeniz",
+      "category": "Tahıl ve bakliyat",
+      "minutes": 140,
+      "servings": 6,
+      "ingredients": [
+        {
+          "food": "Aşurelik buğday",
+          "grams": 300
+        },
+        {
+          "food": "Tavuk göğsü",
+          "grams": 450
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 45
+        },
+        {
+          "food": "Pul biber",
+          "grams": 5
+        },
+        {
+          "food": "Su",
+          "grams": 1500
+        },
+        {
+          "food": "Tuz",
+          "grams": 5
+        }
+      ],
+      "steps": [
+        "Bir gece ıslatılmış buğdayı süzüp taze suyla tencereye al. Tavuğu kat ve buğday dağılana kadar pişir.",
+        "Pişen tavuğu didikle. Buğdayla birlikte tahta kaşıkla döverek lifli, koyu bir kıvam elde et, tuzunu ekle.",
+        "Tereyağında pul biberi köpürtüp üzerine gezdir."
+      ]
+    },
+    {
+      "id": "058",
+      "name": "Mercimek Köftesi",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Tahıl ve bakliyat",
+      "minutes": 45,
+      "servings": 6,
+      "ingredients": [
+        {
+          "food": "Kırmızı mercimek",
+          "grams": 200
+        },
+        {
+          "food": "İnce bulgur",
+          "grams": 140
+        },
+        {
+          "food": "Soğan",
+          "grams": 130
+        },
+        {
+          "food": "Taze soğan",
+          "grams": 50
+        },
+        {
+          "food": "Maydanoz",
+          "grams": 25
+        },
+        {
+          "food": "Biber salçası",
+          "grams": 30
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 35
+        },
+        {
+          "food": "Su",
+          "grams": 500
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 30
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Mercimeği suda dağılana kadar pişir. Suyu az kalınca ince bulguru ekleyip ocaktan al, üstü kapalı şişir.",
+        "Soğan ve salçayı yağda kavurup karışıma ekle. Ilınınca kıyılmış otlar, limon ve tuzla yoğur.",
+        "Avucunda sıkarak biçimlendir."
+      ]
+    },
+    {
+      "id": "059",
+      "name": "Kısır",
+      "place": "Hatay",
+      "region": "Akdeniz",
+      "category": "Tahıl ve bakliyat",
+      "minutes": 30,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "İnce bulgur",
+          "grams": 200
+        },
+        {
+          "food": "Su",
+          "grams": 220
+        },
+        {
+          "food": "Biber salçası",
+          "grams": 30
+        },
+        {
+          "food": "Domates salçası",
+          "grams": 25
+        },
+        {
+          "food": "Taze soğan",
+          "grams": 40
+        },
+        {
+          "food": "Maydanoz",
+          "grams": 30
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 35
+        },
+        {
+          "food": "Nar ekşisi",
+          "grams": 30
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 25
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Bulgura sıcak suyu döküp üzerini kapat. 12 dakika sonra çatalla havalandır.",
+        "Salçaları ve tuzu bulgura yedir. Kıyılmış yeşillikler, zeytinyağı, nar ekşisi ve limonla harmanla."
+      ]
+    },
+    {
+      "id": "060",
+      "name": "Menemen",
+      "place": "İzmir",
+      "region": "Ege",
+      "category": "Kahvaltı",
+      "minutes": 20,
+      "servings": 2,
+      "ingredients": [
+        {
+          "food": "Yumurta",
+          "grams": 150
+        },
+        {
+          "food": "Domates",
+          "grams": 350
+        },
+        {
+          "food": "Sivri biber",
+          "grams": 90
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 18
+        },
+        {
+          "food": "Tuz",
+          "grams": 2
+        }
+      ],
+      "steps": [
+        "Biberi ince kesip yağda yumuşat. Küp doğranmış domates ve tuzu ekleyip suyunu hafifçe çektir.",
+        "Yumurtaları kırıp hafifçe karıştır. Kısık ateşte yumurta istenen kıvama gelene kadar pişir."
+      ]
+    },
+    {
+      "id": "061",
+      "name": "Çılbır",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Kahvaltı",
+      "minutes": 20,
+      "servings": 2,
+      "ingredients": [
+        {
+          "food": "Yumurta",
+          "grams": 100
+        },
+        {
+          "food": "Yoğurt",
+          "grams": 220
+        },
+        {
+          "food": "Sarımsak",
+          "grams": 6
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 20
+        },
+        {
+          "food": "Pul biber",
+          "grams": 3
+        },
+        {
+          "food": "Su",
+          "grams": 1000
+        },
+        {
+          "food": "Tuz",
+          "grams": 2
+        }
+      ],
+      "steps": [
+        "Yoğurdu ezilmiş sarımsak ve tuzla çırp. Suyu hafif kaynama noktasına getir.",
+        "Yumurtaları ayrı küçük kaplardan suya yavaşça bırak. Akları toparlanana kadar pişirip süzerek yoğurda al.",
+        "Tereyağında biberi köpürtüp üzerine dök."
+      ]
+    },
+    {
+      "id": "062",
+      "name": "Kuymak",
+      "place": "Trabzon",
+      "region": "Karadeniz",
+      "category": "Kahvaltı",
+      "minutes": 20,
+      "servings": 2,
+      "ingredients": [
+        {
+          "food": "Mısır unu",
+          "grams": 45
+        },
+        {
+          "food": "Kolot peyniri",
+          "grams": 130
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 35
+        },
+        {
+          "food": "Su",
+          "grams": 220
+        }
+      ],
+      "steps": [
+        "Tereyağını tavada erit, mısır ununu kısık ateşte kokusu çıkana kadar kavur.",
+        "Sıcak suyu yavaşça karıştırarak kat. Koyulaşınca dilimlenmiş kolotu ekle. Peynir uzayıp yağ üstte görünene kadar pişir."
+      ]
+    },
+    {
+      "id": "063",
+      "name": "Otlu Kaygana",
+      "place": "Trabzon",
+      "region": "Karadeniz",
+      "category": "Kahvaltı",
+      "minutes": 25,
+      "servings": 3,
+      "ingredients": [
+        {
+          "food": "Yumurta",
+          "grams": 150
+        },
+        {
+          "food": "Buğday unu",
+          "grams": 100
+        },
+        {
+          "food": "Süt",
+          "grams": 160
+        },
+        {
+          "food": "Taze soğan",
+          "grams": 20
+        },
+        {
+          "food": "Maydanoz",
+          "grams": 15
+        },
+        {
+          "food": "Dereotu",
+          "grams": 15
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 18
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Süt, un, yumurta ve tuzu pürüzsüz çırp. İnce kıydığın otları ekle.",
+        "Yağlanmış sıcak tavaya ince tabaka dök. Altı kızarınca çevir, diğer yüzü de pişir. Hamur bitene kadar tekrarla."
+      ]
+    },
+    {
+      "id": "064",
+      "name": "Sucuklu Yumurta",
+      "place": "Kayseri",
+      "region": "İç Anadolu",
+      "category": "Kahvaltı",
+      "minutes": 15,
+      "servings": 2,
+      "ingredients": [
+        {
+          "food": "Sucuk",
+          "grams": 120
+        },
+        {
+          "food": "Yumurta",
+          "grams": 150
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 10
+        }
+      ],
+      "steps": [
+        "Sucuğu ince halkalara kes. Tereyağında iki yüzünü çevir.",
+        "Yumurtaları dilimlerin arasına kır. Kapağı kapatıp akları tamamen pişene kadar kısık ateşte tut."
+      ]
+    },
+    {
+      "id": "065",
+      "name": "Kayseri Mantısı",
+      "place": "Kayseri",
+      "region": "İç Anadolu",
+      "category": "Hamur işleri",
+      "minutes": 95,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Buğday unu",
+          "grams": 300
+        },
+        {
+          "food": "Yumurta",
+          "grams": 50
+        },
+        {
+          "food": "Su",
+          "grams": 110
+        },
+        {
+          "food": "Dana kıyma",
+          "grams": 180
+        },
+        {
+          "food": "Soğan",
+          "grams": 60
+        },
+        {
+          "food": "Yoğurt",
+          "grams": 300
+        },
+        {
+          "food": "Sarımsak",
+          "grams": 8
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 25
+        },
+        {
+          "food": "Domates salçası",
+          "grams": 12
+        },
+        {
+          "food": "Pul biber",
+          "grams": 3
+        },
+        {
+          "food": "Kuru nane",
+          "grams": 2
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Un, yumurta, su ve tuzun yarısıyla sert bir hamur yoğurup 20 dakika dinlendir. Kıymayı rendelenmiş soğan ve kalan tuzla karıştır.",
+        "Hamuru ince açıp küçük kareler kes. Ortalarına az kıyma koyup dört ucunu birleştir.",
+        "Bol kaynar suda hamur ve kıyma pişene kadar haşla. Süzüp sarımsaklı yoğurtla kapla. Tereyağında salça ve biberi çevirip üzerine dök, nane serp."
+      ]
+    },
+    {
+      "id": "066",
+      "name": "Sinop Mantısı",
+      "place": "Sinop",
+      "region": "Karadeniz",
+      "category": "Hamur işleri",
+      "minutes": 85,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Buğday unu",
+          "grams": 300
+        },
+        {
+          "food": "Yumurta",
+          "grams": 50
+        },
+        {
+          "food": "Su",
+          "grams": 115
+        },
+        {
+          "food": "Dana kıyma",
+          "grams": 190
+        },
+        {
+          "food": "Soğan",
+          "grams": 70
+        },
+        {
+          "food": "Yoğurt",
+          "grams": 200
+        },
+        {
+          "food": "Sarımsak",
+          "grams": 8
+        },
+        {
+          "food": "Ceviz",
+          "grams": 65
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 30
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Un, yumurta, su ve tuzla hamur yoğurup dinlendir. Soğanı rendeleyip kıymayla karıştır.",
+        "Hamuru aç, kareler kes ve iç koy. Üçgen katlayıp iki ucunu arkada birleştir. Kaynar suda içi pişene kadar haşla.",
+        "Tabağın bir yarısına sarımsaklı yoğurt, diğerine dövülmüş ceviz koy. Eritilmiş tereyağı gezdir."
+      ]
+    },
+    {
+      "id": "067",
+      "name": "Tepsi Mantısı",
+      "place": "Kayseri",
+      "region": "İç Anadolu",
+      "category": "Hamur işleri",
+      "minutes": 90,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Buğday unu",
+          "grams": 300
+        },
+        {
+          "food": "Yumurta",
+          "grams": 50
+        },
+        {
+          "food": "Su",
+          "grams": 350
+        },
+        {
+          "food": "Dana kıyma",
+          "grams": 200
+        },
+        {
+          "food": "Soğan",
+          "grams": 75
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 25
+        },
+        {
+          "food": "Domates salçası",
+          "grams": 20
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Un, yumurta, suyun yaklaşık üçte biri ve tuzla sert hamur yoğur. Dinlendirip ince aç ve kareler kes.",
+        "Soğanlı kıymayı karelere böl. İki kenarı sıkarak ortası açık kayık yap, yağlanmış tepsiye diz.",
+        "200 °C fırında kızart. Kalan sıcak suyu salça ve tereyağıyla açıp gezdir, hamur ve et pişene kadar 15 dakika daha fırınla."
+      ]
+    },
+    {
+      "id": "068",
+      "name": "Lahmacun",
+      "place": "Gaziantep",
+      "region": "Güneydoğu Anadolu",
+      "category": "Hamur işleri",
+      "minutes": 75,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Buğday unu",
+          "grams": 320
+        },
+        {
+          "food": "Su",
+          "grams": 190
+        },
+        {
+          "food": "Kuzu kıyma",
+          "grams": 230
+        },
+        {
+          "food": "Domates",
+          "grams": 140
+        },
+        {
+          "food": "Kırmızı biber",
+          "grams": 80
+        },
+        {
+          "food": "Soğan",
+          "grams": 45
+        },
+        {
+          "food": "Sarımsak",
+          "grams": 12
+        },
+        {
+          "food": "Maydanoz",
+          "grams": 20
+        },
+        {
+          "food": "Biber salçası",
+          "grams": 15
+        },
+        {
+          "food": "Tuz",
+          "grams": 5
+        }
+      ],
+      "steps": [
+        "Un, su ve tuzun yarısını yoğur, hamuru 25 dakika dinlendir.",
+        "Sebze ve otları ince kıy. Kıyma, salça ve kalan tuzla ıslak bir harç yap.",
+        "Hamuru sekiz bezeye böl, çok ince aç. Harcı kenarlara kadar yay. Önceden 250 °C ısıtılmış tepside et pişip kenarlar kızarana kadar partilerle pişir."
+      ]
+    },
+    {
+      "id": "069",
+      "name": "Etli Ekmek",
+      "place": "Konya",
+      "region": "İç Anadolu",
+      "category": "Hamur işleri",
+      "minutes": 85,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Buğday unu",
+          "grams": 360
+        },
+        {
+          "food": "Su",
+          "grams": 220
+        },
+        {
+          "food": "Kuru maya",
+          "grams": 4
+        },
+        {
+          "food": "Dana kıyma",
+          "grams": 250
+        },
+        {
+          "food": "Soğan",
+          "grams": 100
+        },
+        {
+          "food": "Domates",
+          "grams": 130
+        },
+        {
+          "food": "Sivri biber",
+          "grams": 50
+        },
+        {
+          "food": "Tuz",
+          "grams": 5
+        }
+      ],
+      "steps": [
+        "Un, su, maya ve tuzun yarısını yoğurup iki katına yaklaşana kadar mayalandır.",
+        "Soğan, domates ve biberi çok ince kesip kıyma ve kalan tuzla karıştır.",
+        "Hamuru uzun ince şeritler halinde açıp harcı yay. 250 °C ısıtılmış tepside hamur kızarıp et pişene kadar fırınla."
+      ]
+    },
+    {
+      "id": "070",
+      "name": "Kıymalı Pide",
+      "place": "Samsun",
+      "region": "Karadeniz",
+      "category": "Hamur işleri",
+      "minutes": 85,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Buğday unu",
+          "grams": 380
+        },
+        {
+          "food": "Su",
+          "grams": 230
+        },
+        {
+          "food": "Kuru maya",
+          "grams": 5
+        },
+        {
+          "food": "Dana kıyma",
+          "grams": 250
+        },
+        {
+          "food": "Soğan",
+          "grams": 100
+        },
+        {
+          "food": "Domates",
+          "grams": 100
+        },
+        {
+          "food": "Sivri biber",
+          "grams": 60
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 15
+        },
+        {
+          "food": "Tuz",
+          "grams": 5
+        }
+      ],
+      "steps": [
+        "Un, maya, ılık su ve tuzu yoğurup 40 dakika mayalandır. Kıyma, ince soğan, biber ve domatesi karıştır.",
+        "Dört bezeyi uzun oval aç, harcı yay. Kenarları içe katlayıp uçlarını birleştir.",
+        "230 °C fırında kenarlar kızarıp et pişene kadar yaklaşık 18 dakika pişir. Sıcakken kenarları yağla."
+      ]
+    },
+    {
+      "id": "071",
+      "name": "Kaşarlı Pide",
+      "place": "Karadeniz",
+      "region": "Karadeniz",
+      "category": "Hamur işleri",
+      "minutes": 80,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Buğday unu",
+          "grams": 380
+        },
+        {
+          "food": "Su",
+          "grams": 230
+        },
+        {
+          "food": "Kuru maya",
+          "grams": 5
+        },
+        {
+          "food": "Kaşar peyniri",
+          "grams": 240
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 15
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Un, su, tuz ve mayayla yumuşak hamur yap. Hacmi iki katına yaklaşana kadar beklet.",
+        "Dört bezeyi oval açıp kaşar rendesini paylaştır. Kenarları içe kıvırıp uçları sık.",
+        "230 °C fırında altı ve kenarları kızarana kadar pişir. Tereyağıyla kenarları parlat."
+      ]
+    },
+    {
+      "id": "072",
+      "name": "Su Böreği",
+      "place": "Erzurum",
+      "region": "Doğu Anadolu",
+      "category": "Hamur işleri",
+      "minutes": 110,
+      "servings": 6,
+      "ingredients": [
+        {
+          "food": "Buğday unu",
+          "grams": 380
+        },
+        {
+          "food": "Yumurta",
+          "grams": 200
+        },
+        {
+          "food": "Su",
+          "grams": 45
+        },
+        {
+          "food": "Beyaz peynir",
+          "grams": 250
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 85
+        },
+        {
+          "food": "Maydanoz",
+          "grams": 20
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Un, yumurta, su ve tuzu yoğur. Sekiz bezeyi dinlendirip ince aç. Peyniri maydanozla ez.",
+        "İlk yufkayı yağlanmış tepsiye ser. Ortadaki yufkaları tek tek kaynar suya batır, soğuk suya alıp süz ve aralarını yağlayarak diz.",
+        "Orta kata peynir koy. Son yufkayı kuru serip yağla. 190 °C fırında altı üstü kızarana kadar yaklaşık 40 dakika pişir."
+      ]
+    },
+    {
+      "id": "073",
+      "name": "Sigara Böreği",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Hamur işleri",
+      "minutes": 30,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Yufka",
+          "grams": 240
+        },
+        {
+          "food": "Beyaz peynir",
+          "grams": 170
+        },
+        {
+          "food": "Maydanoz",
+          "grams": 15
+        },
+        {
+          "food": "Ayçiçek yağı",
+          "grams": 40
+        }
+      ],
+      "steps": [
+        "Yufkaları üçgenlere böl. Ezilmiş peynirle kıyılmış maydanozu karıştır.",
+        "Geniş kenara harç koy, yanları kapatıp rulo sar. Ucu suyla yapıştır.",
+        "Tavada sıcak yağda çevirerek her yüzü altın rengi alana kadar kızart."
+      ]
+    },
+    {
+      "id": "074",
+      "name": "Ispanaklı Kol Böreği",
+      "place": "Trakya",
+      "region": "Marmara",
+      "category": "Hamur işleri",
+      "minutes": 60,
+      "servings": 6,
+      "ingredients": [
+        {
+          "food": "Yufka",
+          "grams": 400
+        },
+        {
+          "food": "Ispanak",
+          "grams": 420
+        },
+        {
+          "food": "Soğan",
+          "grams": 100
+        },
+        {
+          "food": "Yoğurt",
+          "grams": 140
+        },
+        {
+          "food": "Yumurta",
+          "grams": 50
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 45
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Soğan ve ıspanağı az yağda sotele, tuzlayıp soğut. Yumurta, yoğurt ve kalan yağı çırp.",
+        "Yufkaları sosla ıslatıp kenarına harç koy. Rulo yapıp tepside birbirinin çevresine sar.",
+        "Kalan sosu üzerine sür ve 190 °C fırında yaklaşık 35 dakika kızart."
+      ]
+    },
+    {
+      "id": "075",
+      "name": "Peynirli Gözleme",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Hamur işleri",
+      "minutes": 45,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Buğday unu",
+          "grams": 300
+        },
+        {
+          "food": "Su",
+          "grams": 180
+        },
+        {
+          "food": "Beyaz peynir",
+          "grams": 200
+        },
+        {
+          "food": "Maydanoz",
+          "grams": 20
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 20
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Un, su ve tuzu yoğurup 15 dakika dinlendir. Peyniri ezip maydanozla karıştır.",
+        "Dört bezeyi ince aç, yarısına iç yay. Diğer yarıyı kapatıp bastır.",
+        "Kızgın sac veya tavada çevirerek beneklenene kadar pişir. Sıcakken tereyağı sür."
+      ]
+    },
+    {
+      "id": "076",
+      "name": "Çiğ Börek",
+      "place": "Eskişehir",
+      "region": "İç Anadolu",
+      "category": "Hamur işleri",
+      "minutes": 45,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Buğday unu",
+          "grams": 300
+        },
+        {
+          "food": "Su",
+          "grams": 200
+        },
+        {
+          "food": "Dana kıyma",
+          "grams": 200
+        },
+        {
+          "food": "Soğan",
+          "grams": 85
+        },
+        {
+          "food": "Karabiber",
+          "grams": 2
+        },
+        {
+          "food": "Ayçiçek yağı",
+          "grams": 55
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Unu suyun yaklaşık dörtte üçü ve tuzun yarısıyla yoğurup dinlendir. Kıyma, soğan rendesi, karabiber, kalan su ve tuzla sulu iç hazırla.",
+        "Hamuru ince yuvarlak aç. Harcı yarısına ince sür, yarım ay kapat ve kenarları bastır.",
+        "Kızgın yağda iki yüzünü, içi tamamen pişene kadar kızart."
+      ]
+    },
+    {
+      "id": "077",
+      "name": "Antep Katmeri",
+      "place": "Gaziantep",
+      "region": "Güneydoğu Anadolu",
+      "category": "Hamur işleri",
+      "minutes": 35,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Baklavalık yufka",
+          "grams": 160
+        },
+        {
+          "food": "Kaymak",
+          "grams": 120
+        },
+        {
+          "food": "Antep fıstığı",
+          "grams": 75
+        },
+        {
+          "food": "Şeker",
+          "grams": 55
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 40
+        }
+      ],
+      "steps": [
+        "Yufkaları ikişer kat ser, aralarını eritilmiş tereyağıyla ince yağla.",
+        "Orta kısımlara kaymak, çekilmiş fıstık ve şeker paylaştır. Dört kenarı ortaya katlayıp kare yap.",
+        "200 °C fırında yüzü çıtırlaşıp kızarana kadar yaklaşık 15 dakika pişir. Karelere kesip sıcak servis et."
+      ]
+    },
+    {
+      "id": "078",
+      "name": "Bazlama",
+      "place": "İç Anadolu",
+      "region": "İç Anadolu",
+      "category": "Hamur işleri",
+      "minutes": 85,
+      "servings": 6,
+      "ingredients": [
+        {
+          "food": "Buğday unu",
+          "grams": 450
+        },
+        {
+          "food": "Su",
+          "grams": 300
+        },
+        {
+          "food": "Kuru maya",
+          "grams": 6
+        },
+        {
+          "food": "Tuz",
+          "grams": 5
+        }
+      ],
+      "steps": [
+        "Malzemeleri yoğurup yumuşak bir hamur yap. Üstü kapalı hacmi iki katına yaklaşana kadar mayalandır.",
+        "Altı bezeyi parmak kalınlığında aç. Isınmış kalın tavada sık çevirerek iki yüzü beneklenip içi pişene kadar tut."
+      ]
+    },
+    {
+      "id": "079",
+      "name": "Simit",
+      "place": "İstanbul",
+      "region": "Marmara",
+      "category": "Hamur işleri",
+      "minutes": 95,
+      "servings": 6,
+      "ingredients": [
+        {
+          "food": "Buğday unu",
+          "grams": 440
+        },
+        {
+          "food": "Su",
+          "grams": 270
+        },
+        {
+          "food": "Kuru maya",
+          "grams": 6
+        },
+        {
+          "food": "Pekmez",
+          "grams": 65
+        },
+        {
+          "food": "Susam",
+          "grams": 90
+        },
+        {
+          "food": "Tuz",
+          "grams": 5
+        }
+      ],
+      "steps": [
+        "Un, suyun yaklaşık onda dokuzu, maya ve tuzla hamur yoğurup 40 dakika mayalandır.",
+        "Bezeleri uzun fitil yap. İkişer fitili burup halka şeklinde birleştir. Pekmezi kalan suyla aç.",
+        "Halkaları pekmezli suya, sonra susama batır. 15 dakika dinlendirip 220 °C fırında kızarana kadar yaklaşık 20 dakika pişir."
+      ]
+    },
+    {
+      "id": "080",
+      "name": "Pişi",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Hamur işleri",
+      "minutes": 70,
+      "servings": 6,
+      "ingredients": [
+        {
+          "food": "Buğday unu",
+          "grams": 400
+        },
+        {
+          "food": "Su",
+          "grams": 265
+        },
+        {
+          "food": "Kuru maya",
+          "grams": 6
+        },
+        {
+          "food": "Tuz",
+          "grams": 5
+        },
+        {
+          "food": "Ayçiçek yağı",
+          "grams": 55
+        }
+      ],
+      "steps": [
+        "Un, ılık su, tuz ve mayayı yoğur. Hamur iki katına yaklaşana kadar üstünü ört.",
+        "Yağlı elle küçük parçalar al, yassılaştır ve ortasına delik aç.",
+        "Tavada ısıttığın yağda iki yüzünü kızart, içinin pişmesi için çok kalın bırakma."
+      ]
+    },
+    {
+      "id": "081",
+      "name": "Tantuni",
+      "place": "Mersin",
+      "region": "Akdeniz",
+      "category": "Et yemekleri",
+      "minutes": 50,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Dana kuşbaşı",
+          "grams": 420
+        },
+        {
+          "food": "Lavaş",
+          "grams": 240
+        },
+        {
+          "food": "Domates",
+          "grams": 140
+        },
+        {
+          "food": "Soğan",
+          "grams": 90
+        },
+        {
+          "food": "Maydanoz",
+          "grams": 15
+        },
+        {
+          "food": "Ayçiçek yağı",
+          "grams": 25
+        },
+        {
+          "food": "Pul biber",
+          "grams": 5
+        },
+        {
+          "food": "Su",
+          "grams": 150
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Eti çok küçük doğra ve az suyla yumuşayıncaya kadar pişir.",
+        "Geniş tavada yağ, biber ve tuzla etleri çevir, kurudukça pişme suyundan ekle. Lavaşı tavanın üzerinde ısıt.",
+        "Eti, ince soğan, domates ve maydanozu lavaşa paylaştırıp sıkıca sar."
+      ]
+    },
+    {
+      "id": "082",
+      "name": "Çökertme Kebabı",
+      "place": "Muğla",
+      "region": "Ege",
+      "category": "Et yemekleri",
+      "minutes": 50,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Dana kuşbaşı",
+          "grams": 450
+        },
+        {
+          "food": "Patates",
+          "grams": 500
+        },
+        {
+          "food": "Yoğurt",
+          "grams": 240
+        },
+        {
+          "food": "Sarımsak",
+          "grams": 8
+        },
+        {
+          "food": "Domates",
+          "grams": 200
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 18
+        },
+        {
+          "food": "Ayçiçek yağı",
+          "grams": 40
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Patatesleri kibrit çöpü gibi kes, kurulayıp yağla harmanla ve 220 °C fırında kızart.",
+        "Eti ince şerit kes, kızgın tavada içi pişene kadar sotele ve tuzla. Domatesi tereyağında sos kıvamına getir.",
+        "Patatesin üstüne sarımsaklı yoğurt, domates sosu ve eti sırayla koy."
+      ]
+    },
+    {
+      "id": "083",
+      "name": "Kâğıtta Levrek",
+      "place": "Ege",
+      "region": "Ege",
+      "category": "Deniz ürünleri",
+      "minutes": 35,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Levrek fileto",
+          "grams": 600
+        },
+        {
+          "food": "Soğan",
+          "grams": 150
+        },
+        {
+          "food": "Domates",
+          "grams": 200
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 25
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 25
+        },
+        {
+          "food": "Dereotu",
+          "grams": 10
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Dört yağlı kâğıda soğan ve domates dilimleri ser. Üstüne balıkları yerleştir.",
+        "Tuz, yağ, dereotu ve limonu paylaştır. Kâğıtları buhar içeride kalacak şekilde kapat.",
+        "200 °C fırında balık kolayca katmanlara ayrılana kadar yaklaşık 20 dakika pişir."
+      ]
+    },
+    {
+      "id": "084",
+      "name": "Hamsi Tava",
+      "place": "Trabzon",
+      "region": "Karadeniz",
+      "category": "Deniz ürünleri",
+      "minutes": 30,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Hamsi (ayıklanmış)",
+          "grams": 650
+        },
+        {
+          "food": "Mısır unu",
+          "grams": 70
+        },
+        {
+          "food": "Ayçiçek yağı",
+          "grams": 35
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 20
+        }
+      ],
+      "steps": [
+        "Hamsileri kurula, tuzla ve mısır ununa bulayıp fazla unu silkele.",
+        "Yağlı sıcak tavaya kuyruklar merkeze bakacak şekilde sık diz. Alt yüz kızarınca kapakla çevir, diğer yüzü de pişir. Limonla sun."
+      ]
+    },
+    {
+      "id": "085",
+      "name": "Palamut Buğulama",
+      "place": "Karadeniz",
+      "region": "Karadeniz",
+      "category": "Deniz ürünleri",
+      "minutes": 40,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Palamut dilimi",
+          "grams": 650
+        },
+        {
+          "food": "Soğan",
+          "grams": 200
+        },
+        {
+          "food": "Domates",
+          "grams": 250
+        },
+        {
+          "food": "Sivri biber",
+          "grams": 70
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 20
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 25
+        },
+        {
+          "food": "Su",
+          "grams": 70
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Soğan ve domatesi halka kesip tencereye diz. Balığı, biberi ve kalan sebzeleri yerleştir.",
+        "Yağ, limon, su ve tuzu ekle. Kapağı kapalı, balık opaklaşıp kolayca ayrılana kadar kısık ateşte pişir."
+      ]
+    },
+    {
+      "id": "086",
+      "name": "Midye Dolma",
+      "place": "İzmir",
+      "region": "Ege",
+      "category": "Deniz ürünleri",
+      "minutes": 65,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Midye eti",
+          "grams": 300
+        },
+        {
+          "food": "Pirinç",
+          "grams": 150
+        },
+        {
+          "food": "Soğan",
+          "grams": 120
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 30
+        },
+        {
+          "food": "Kuş üzümü",
+          "grams": 20
+        },
+        {
+          "food": "Yenibahar",
+          "grams": 3
+        },
+        {
+          "food": "Karabiber",
+          "grams": 2
+        },
+        {
+          "food": "Su",
+          "grams": 260
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 35
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Pişirmeye hazır, temizlenmiş kabuklu midye kullan, gramaj et ağırlığıdır. Soğanı yağda çevir, pirinç, üzüm, baharat ve tuzu kat.",
+        "Suyun yarısıyla pirinci yarı pişir. Kabukların içine midye etiyle birlikte az pilav yerleştirip kapat.",
+        "Tencereye sık diz, kalan sıcak suyla kapalı olarak pirinç ve midye tamamen pişene kadar buharda pişir. Limonla sun."
+      ]
+    },
+    {
+      "id": "087",
+      "name": "Balık Ekmek",
+      "place": "İstanbul",
+      "region": "Marmara",
+      "category": "Deniz ürünleri",
+      "minutes": 25,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Uskumru fileto",
+          "grams": 500
+        },
+        {
+          "food": "Ekmek",
+          "grams": 360
+        },
+        {
+          "food": "Soğan",
+          "grams": 80
+        },
+        {
+          "food": "Marul",
+          "grams": 100
+        },
+        {
+          "food": "Domates",
+          "grams": 100
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 25
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 15
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Kılçıkları ayıklanmış filetoları yağla ve tuzla. Sıcak tavada iki yüzü kızarıp içi opaklaşana kadar pişir.",
+        "Ekmekleri aç, marul, soğan, domates ve balığı yerleştir. Limon gezdirip sıcak sun."
+      ]
+    },
+    {
+      "id": "088",
+      "name": "Kaşarlı Alabalık",
+      "place": "Bolu",
+      "region": "Karadeniz",
+      "category": "Deniz ürünleri",
+      "minutes": 35,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Alabalık fileto",
+          "grams": 620
+        },
+        {
+          "food": "Kaşar peyniri",
+          "grams": 90
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 20
+        },
+        {
+          "food": "Domates",
+          "grams": 140
+        },
+        {
+          "food": "Sivri biber",
+          "grams": 60
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Filetoları tereyağlanmış fırın kaplarına diz. Tuz, domates ve biber dilimlerini ekle.",
+        "190 °C fırında 15 dakika pişir. Kaşarı serpip peynir kızarana ve balığın içi pişene kadar fırında tut."
+      ]
+    },
+    {
+      "id": "089",
+      "name": "Sac Kavurma",
+      "place": "Doğu Anadolu",
+      "region": "Doğu Anadolu",
+      "category": "Et yemekleri",
+      "minutes": 50,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Kuzu kuşbaşı",
+          "grams": 550
+        },
+        {
+          "food": "Soğan",
+          "grams": 140
+        },
+        {
+          "food": "Sivri biber",
+          "grams": 140
+        },
+        {
+          "food": "Domates",
+          "grams": 220
+        },
+        {
+          "food": "Kuyruk yağı",
+          "grams": 20
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Kuyruk yağını çok küçük kesip kızgın saçta erit. Eti ekle ve suyunu salıp çekene kadar kavur.",
+        "Soğan ve biberi doğrayıp ekle. Domates ve tuzu kat, et yumuşayıp suyu azalıncaya kadar çevir."
+      ]
+    },
+    {
+      "id": "090",
+      "name": "Ankara Tava",
+      "place": "Ankara",
+      "region": "İç Anadolu",
+      "category": "Et yemekleri",
+      "minutes": 85,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Kuzu kuşbaşı",
+          "grams": 450
+        },
+        {
+          "food": "Arpa şehriye",
+          "grams": 230
+        },
+        {
+          "food": "Soğan",
+          "grams": 100
+        },
+        {
+          "food": "Domates",
+          "grams": 150
+        },
+        {
+          "food": "Sivri biber",
+          "grams": 80
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 25
+        },
+        {
+          "food": "Su",
+          "grams": 520
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Eti soğan ve biberle kavur. Domates, tuz ve suyla et yumuşayana kadar kapalı pişir.",
+        "Şehriyeyi ayrı tavada tereyağıyla renk alana kadar çevir. Tepsiye al, eti ve suyunu üzerine yay.",
+        "190 °C fırında şehriye yumuşayıp suyu çekene kadar pişir, 10 dakika dinlendir."
+      ]
+    },
+    {
+      "id": "091",
+      "name": "Elbasan Tava",
+      "place": "Trakya",
+      "region": "Marmara",
+      "category": "Et yemekleri",
+      "minutes": 100,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Kuzu kuşbaşı",
+          "grams": 500
+        },
+        {
+          "food": "Soğan",
+          "grams": 100
+        },
+        {
+          "food": "Yoğurt",
+          "grams": 300
+        },
+        {
+          "food": "Yumurta",
+          "grams": 100
+        },
+        {
+          "food": "Buğday unu",
+          "grams": 35
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 20
+        },
+        {
+          "food": "Su",
+          "grams": 300
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Eti soğan ve tereyağıyla çevir. Su ve tuzla yumuşayana kadar kapalı pişir, fırın kabına al.",
+        "Yoğurt, yumurta ve unu çırpıp biraz ılık et suyuyla aç. Etin üzerine dök.",
+        "200 °C fırında yoğurtlu katman kızarıp ortası pişene kadar yaklaşık 25 dakika pişir."
+      ]
+    },
+    {
+      "id": "092",
+      "name": "Patlıcan Kebabı",
+      "place": "Şanlıurfa",
+      "region": "Güneydoğu Anadolu",
+      "category": "Et yemekleri",
+      "minutes": 80,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Patlıcan",
+          "grams": 650
+        },
+        {
+          "food": "Kuzu kıyma",
+          "grams": 450
+        },
+        {
+          "food": "Domates",
+          "grams": 180
+        },
+        {
+          "food": "Sivri biber",
+          "grams": 100
+        },
+        {
+          "food": "Karabiber",
+          "grams": 3
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        },
+        {
+          "food": "Su",
+          "grams": 100
+        }
+      ],
+      "steps": [
+        "Kıymayı tuz ve karabiberle yoğurup yuvarlak köfteler yap. Patlıcanı kalın halkalara kes.",
+        "Tepsiye bir patlıcan bir köfte diz. Ortasına domates ve biber koy, kenardan su ekle.",
+        "200 °C fırında üstü kapalı 35 dakika pişir. Kapağı açıp et ve patlıcan kızarana kadar pişirmeyi sürdür."
+      ]
+    },
+    {
+      "id": "093",
+      "name": "Ekşili Köfte",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Et yemekleri",
+      "minutes": 55,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Dana kıyma",
+          "grams": 320
+        },
+        {
+          "food": "Pirinç",
+          "grams": 55
+        },
+        {
+          "food": "Soğan",
+          "grams": 70
+        },
+        {
+          "food": "Patates",
+          "grams": 150
+        },
+        {
+          "food": "Havuç",
+          "grams": 100
+        },
+        {
+          "food": "Yoğurt",
+          "grams": 100
+        },
+        {
+          "food": "Yumurta",
+          "grams": 50
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 25
+        },
+        {
+          "food": "Buğday unu",
+          "grams": 20
+        },
+        {
+          "food": "Su",
+          "grams": 800
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Kıyma, rendelenmiş soğan, yıkanmış pirinç ve tuzu yoğurup fındık büyüklüğünde yuvarla. Una bula.",
+        "Patates ve havucu suyla kaynat. Köfteleri ekleyip pirinç ve et pişene kadar yaklaşık 25 dakika kaynat.",
+        "Yoğurt, yumurta ve limonu çırp. Sıcak suyla ılıtıp karıştırarak tencereye kat ve hafifçe kaynat."
+      ]
+    },
+    {
+      "id": "094",
+      "name": "İçli Köfte",
+      "place": "Gaziantep",
+      "region": "Güneydoğu Anadolu",
+      "category": "Et yemekleri",
+      "minutes": 100,
+      "servings": 6,
+      "ingredients": [
+        {
+          "food": "İnce bulgur",
+          "grams": 250
+        },
+        {
+          "food": "İrmik",
+          "grams": 60
+        },
+        {
+          "food": "Buğday unu",
+          "grams": 40
+        },
+        {
+          "food": "Su",
+          "grams": 300
+        },
+        {
+          "food": "Dana kıyma",
+          "grams": 300
+        },
+        {
+          "food": "Soğan",
+          "grams": 140
+        },
+        {
+          "food": "Ceviz",
+          "grams": 45
+        },
+        {
+          "food": "Biber salçası",
+          "grams": 22
+        },
+        {
+          "food": "Ayçiçek yağı",
+          "grams": 55
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Kıyma ve soğanı yağın bir kısmında kavur, ceviz ve biraz tuz kat, soğut. Bulguru ve irmiği sıcak suyla şişir.",
+        "Şişen bulgura un, salça ve kalan tuzu ekle. Elini ıslatarak yoğur. Parçaları başparmağınla oy.",
+        "Kıymalı içle doldur, uçlarını kapat. Tavada yağla nazikçe çevirerek her yüzünü kızart."
+      ]
+    },
+    {
+      "id": "095",
+      "name": "Kilis Tava",
+      "place": "Kilis",
+      "region": "Güneydoğu Anadolu",
+      "category": "Et yemekleri",
+      "minutes": 55,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Kuzu kıyma",
+          "grams": 500
+        },
+        {
+          "food": "Soğan",
+          "grams": 90
+        },
+        {
+          "food": "Kırmızı biber",
+          "grams": 100
+        },
+        {
+          "food": "Sarımsak",
+          "grams": 12
+        },
+        {
+          "food": "Maydanoz",
+          "grams": 15
+        },
+        {
+          "food": "Patates",
+          "grams": 300
+        },
+        {
+          "food": "Domates",
+          "grams": 180
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Soğan, biber, sarımsak ve maydanozu ince kıy, kıyma ve tuzla yoğur.",
+        "Patatesleri ince halka kesip tepsiye diz. Kıymayı üzerlerine ince bir tabaka yay, domatesleri dilimleyip yerleştir.",
+        "200 °C fırında patates yumuşayıp et pişene kadar yaklaşık 35 dakika pişir."
+      ]
+    },
+    {
+      "id": "096",
+      "name": "Soğan Kebabı",
+      "place": "Gaziantep",
+      "region": "Güneydoğu Anadolu",
+      "category": "Et yemekleri",
+      "minutes": 80,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Soğan",
+          "grams": 650
+        },
+        {
+          "food": "Kuzu kıyma",
+          "grams": 450
+        },
+        {
+          "food": "Nar ekşisi",
+          "grams": 35
+        },
+        {
+          "food": "Su",
+          "grams": 120
+        },
+        {
+          "food": "Karabiber",
+          "grams": 3
+        },
+        {
+          "food": "Tuz",
+          "grams": 4
+        }
+      ],
+      "steps": [
+        "Küçük soğanların dış kabuğunu al, diplerini ayırmadan ortadan yar. Kıymayı tuz ve karabiberle yoğur.",
+        "Soğan aralarına ceviz büyüklüğünde köfteler yerleştir, tepsiye sık diz. Su ekle, üstü kapalı 200 °C fırında 40 dakika pişir.",
+        "Nar ekşisini biraz pişme suyuyla açıp dök. Üstünü açarak soğanlar yumuşayana kadar kızart."
+      ]
+    },
+    {
+      "id": "097",
+      "name": "Cacık",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Mezeler",
+      "minutes": 10,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Yoğurt",
+          "grams": 420
+        },
+        {
+          "food": "Salatalık",
+          "grams": 240
+        },
+        {
+          "food": "Sarımsak",
+          "grams": 8
+        },
+        {
+          "food": "Su",
+          "grams": 180
+        },
+        {
+          "food": "Dereotu",
+          "grams": 8
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 8
+        },
+        {
+          "food": "Tuz",
+          "grams": 2
+        }
+      ],
+      "steps": [
+        "Salatalığı küçük küpler halinde doğra. Yoğurdu su, tuz ve ezilmiş sarımsakla çırp.",
+        "Salatalık ve kıyılmış dereotunu ekle. Kaselere al, yağ gezdirip soğuk servis et."
+      ]
+    },
+    {
+      "id": "098",
+      "name": "Haydari",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Mezeler",
+      "minutes": 10,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Süzme yoğurt",
+          "grams": 300
+        },
+        {
+          "food": "Beyaz peynir",
+          "grams": 65
+        },
+        {
+          "food": "Sarımsak",
+          "grams": 8
+        },
+        {
+          "food": "Dereotu",
+          "grams": 10
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 12
+        },
+        {
+          "food": "Kuru nane",
+          "grams": 2
+        }
+      ],
+      "steps": [
+        "Peyniri çatalla ezip süzme yoğurt ve ezilmiş sarımsakla karıştır.",
+        "İnce kıyılmış dereotu ve naneyi kat. Tabağa yayıp zeytinyağı gezdir."
+      ]
+    },
+    {
+      "id": "099",
+      "name": "Humus",
+      "place": "Hatay",
+      "region": "Akdeniz",
+      "category": "Mezeler",
+      "minutes": 15,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Haşlanmış nohut",
+          "grams": 350
+        },
+        {
+          "food": "Tahin",
+          "grams": 75
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 35
+        },
+        {
+          "food": "Sarımsak",
+          "grams": 8
+        },
+        {
+          "food": "Kimyon",
+          "grams": 3
+        },
+        {
+          "food": "Su",
+          "grams": 50
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 18
+        },
+        {
+          "food": "Pul biber",
+          "grams": 2
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Nohut, tahin, limon, sarımsak, kimyon ve tuzu mutfak robotuna al.",
+        "Suyu yavaş yavaş ekleyip krema kıvamına getir. Tabağa yay, üzerine yağ ve pul biber ekle."
+      ]
+    },
+    {
+      "id": "100",
+      "name": "Acılı Ezme",
+      "place": "Adana",
+      "region": "Akdeniz",
+      "category": "Mezeler",
+      "minutes": 15,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Domates",
+          "grams": 350
+        },
+        {
+          "food": "Kırmızı biber",
+          "grams": 80
+        },
+        {
+          "food": "Sivri biber",
+          "grams": 45
+        },
+        {
+          "food": "Soğan",
+          "grams": 60
+        },
+        {
+          "food": "Maydanoz",
+          "grams": 15
+        },
+        {
+          "food": "Biber salçası",
+          "grams": 15
+        },
+        {
+          "food": "Nar ekşisi",
+          "grams": 20
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 15
+        },
+        {
+          "food": "Pul biber",
+          "grams": 3
+        },
+        {
+          "food": "Tuz",
+          "grams": 2
+        }
+      ],
+      "steps": [
+        "Sebzeler ve maydanozu bıçakla çok ince kıy. Domatesin fazla suyunu süz.",
+        "Salça, nar ekşisi, yağ, biber ve tuzu karıştır, sebzelere yedir. Soğuk sun."
+      ]
+    },
+    {
+      "id": "101",
+      "name": "Muhammara",
+      "place": "Hatay",
+      "region": "Akdeniz",
+      "category": "Mezeler",
+      "minutes": 20,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Kırmızı biber",
+          "grams": 220
+        },
+        {
+          "food": "Ceviz",
+          "grams": 95
+        },
+        {
+          "food": "Ekmek",
+          "grams": 50
+        },
+        {
+          "food": "Biber salçası",
+          "grams": 20
+        },
+        {
+          "food": "Nar ekşisi",
+          "grams": 20
+        },
+        {
+          "food": "Sarımsak",
+          "grams": 8
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 22
+        },
+        {
+          "food": "Kimyon",
+          "grams": 2
+        }
+      ],
+      "steps": [
+        "Biberi közleyip soy. Ekmek içini ufala, cevizi iri çek.",
+        "Biber, salça, sarımsak, yağ, kimyon ve nar ekşisini robotta çek. Ekmek ve cevizi ekleyip hafif taneli bırak."
+      ]
+    },
+    {
+      "id": "102",
+      "name": "Fava",
+      "place": "Ege",
+      "region": "Ege",
+      "category": "Mezeler",
+      "minutes": 60,
+      "servings": 6,
+      "ingredients": [
+        {
+          "food": "Kuru iç bakla",
+          "grams": 240
+        },
+        {
+          "food": "Soğan",
+          "grams": 100
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 40
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 25
+        },
+        {
+          "food": "Dereotu",
+          "grams": 10
+        },
+        {
+          "food": "Su",
+          "grams": 750
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Baklayı önceden ıslatıp süz. Doğranmış soğan ve taze suyla bakla dağılana kadar pişir.",
+        "Fazla suyu ayır. Tuz, limon ve yağın yarısıyla pürüzsüz ez. Geniş kaba yayıp soğut.",
+        "Dilimle, kalan yağ ve dereotuyla sun."
+      ]
+    },
+    {
+      "id": "103",
+      "name": "Deniz Börülcesi",
+      "place": "İzmir",
+      "region": "Ege",
+      "category": "Mezeler",
+      "minutes": 25,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Deniz börülcesi",
+          "grams": 450
+        },
+        {
+          "food": "Sarımsak",
+          "grams": 8
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 30
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 35
+        }
+      ],
+      "steps": [
+        "Börülceyi yıkayıp kaynar suda sapından sıyrılacak kıvama kadar haşla. Soğuk sudan geçir.",
+        "Dalları tutup etli kısmını sert iç saptan sıyır. Ezilmiş sarımsak, limon ve yağla harmanla."
+      ]
+    },
+    {
+      "id": "104",
+      "name": "Antalya Piyazı",
+      "place": "Antalya",
+      "region": "Akdeniz",
+      "category": "Mezeler",
+      "minutes": 20,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Haşlanmış kuru fasulye",
+          "grams": 420
+        },
+        {
+          "food": "Tahin",
+          "grams": 55
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 35
+        },
+        {
+          "food": "Sarımsak",
+          "grams": 8
+        },
+        {
+          "food": "Su",
+          "grams": 60
+        },
+        {
+          "food": "Soğan",
+          "grams": 90
+        },
+        {
+          "food": "Domates",
+          "grams": 150
+        },
+        {
+          "food": "Yumurta",
+          "grams": 100
+        },
+        {
+          "food": "Maydanoz",
+          "grams": 12
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 20
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Yumurtaları katı haşla, soy ve dilimle. Fasulyenin bir kaşığını tahin, limon, sarımsak, su ve tuzla ez.",
+        "Kalan fasulyeyi ince soğan ve domatesle karıştır. Sosu dök, yumurta, maydanoz ve zeytinyağıyla tamamla."
+      ]
+    },
+    {
+      "id": "105",
+      "name": "Gavurdağı Salatası",
+      "place": "Gaziantep",
+      "region": "Güneydoğu Anadolu",
+      "category": "Mezeler",
+      "minutes": 15,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Domates",
+          "grams": 360
+        },
+        {
+          "food": "Salatalık",
+          "grams": 140
+        },
+        {
+          "food": "Sivri biber",
+          "grams": 70
+        },
+        {
+          "food": "Soğan",
+          "grams": 50
+        },
+        {
+          "food": "Ceviz",
+          "grams": 60
+        },
+        {
+          "food": "Nar ekşisi",
+          "grams": 22
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 25
+        },
+        {
+          "food": "Maydanoz",
+          "grams": 12
+        },
+        {
+          "food": "Sumak",
+          "grams": 3
+        },
+        {
+          "food": "Tuz",
+          "grams": 2
+        }
+      ],
+      "steps": [
+        "Domates, salatalık, biber, soğan ve maydanozu çok küçük küpler halinde kes.",
+        "Nar ekşisi, yağ, sumak ve tuzla harmanla. Servise yakın iri dövülmüş cevizi ekle."
+      ]
+    },
+    {
+      "id": "106",
+      "name": "Çoban Salata",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Mezeler",
+      "minutes": 10,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Domates",
+          "grams": 350
+        },
+        {
+          "food": "Salatalık",
+          "grams": 220
+        },
+        {
+          "food": "Sivri biber",
+          "grams": 70
+        },
+        {
+          "food": "Soğan",
+          "grams": 60
+        },
+        {
+          "food": "Maydanoz",
+          "grams": 12
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 25
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 20
+        },
+        {
+          "food": "Tuz",
+          "grams": 2
+        }
+      ],
+      "steps": [
+        "Domates ve salatalığı küp, biberi halka, soğanı ince doğra. Maydanozu kıy.",
+        "Hepsini geniş kasede karıştır. Limon, yağ ve tuzu servis öncesi ekle."
+      ]
+    },
+    {
+      "id": "107",
+      "name": "Köz Patlıcan Salatası",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Mezeler",
+      "minutes": 35,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Patlıcan",
+          "grams": 600
+        },
+        {
+          "food": "Kırmızı biber",
+          "grams": 130
+        },
+        {
+          "food": "Sarımsak",
+          "grams": 8
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 30
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 25
+        },
+        {
+          "food": "Maydanoz",
+          "grams": 12
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Patlıcan ve biberleri kabukları kabarıp içleri yumuşayana kadar közle. Soy ve bıçakla kıy.",
+        "Sarımsak, limon, yağ ve tuzla karıştır. Kıyılmış maydanoz ekleyip dinlendir."
+      ]
+    },
+    {
+      "id": "108",
+      "name": "Havuç Tarator",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Mezeler",
+      "minutes": 20,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Havuç",
+          "grams": 350
+        },
+        {
+          "food": "Yoğurt",
+          "grams": 260
+        },
+        {
+          "food": "Sarımsak",
+          "grams": 8
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 22
+        },
+        {
+          "food": "Tuz",
+          "grams": 2
+        }
+      ],
+      "steps": [
+        "Havuçları rendeleyip zeytinyağında hafifçe yumuşat. Tamamen soğumaya bırak.",
+        "Yoğurt, ezilmiş sarımsak ve tuzu çırp. Havuçla karıştırıp soğuk servis et."
+      ]
+    },
+    {
+      "id": "109",
+      "name": "Yoğurtlu Semizotu",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Mezeler",
+      "minutes": 10,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Semizotu",
+          "grams": 280
+        },
+        {
+          "food": "Yoğurt",
+          "grams": 300
+        },
+        {
+          "food": "Sarımsak",
+          "grams": 8
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 15
+        },
+        {
+          "food": "Tuz",
+          "grams": 2
+        }
+      ],
+      "steps": [
+        "Semizotunun körpe yaprak ve saplarını seç, iyice yıka ve kurula.",
+        "Yoğurt, ezilmiş sarımsak ve tuzu çırpıp semizotuna yedir. Zeytinyağı gezdir."
+      ]
+    },
+    {
+      "id": "110",
+      "name": "Babagannuş",
+      "place": "Hatay",
+      "region": "Akdeniz",
+      "category": "Mezeler",
+      "minutes": 40,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Patlıcan",
+          "grams": 500
+        },
+        {
+          "food": "Kırmızı biber",
+          "grams": 200
+        },
+        {
+          "food": "Domates",
+          "grams": 180
+        },
+        {
+          "food": "Sarımsak",
+          "grams": 8
+        },
+        {
+          "food": "Nar ekşisi",
+          "grams": 22
+        },
+        {
+          "food": "Zeytinyağı",
+          "grams": 28
+        },
+        {
+          "food": "Tuz",
+          "grams": 2
+        }
+      ],
+      "steps": [
+        "Patlıcan, biber ve domatesi közle. Kabukları soy, fazla suyunu süz ve bıçakla ince kıy.",
+        "Ezilmiş sarımsak, nar ekşisi, yağ ve tuzu ekle. Tatların birleşmesi için biraz dinlendir."
+      ]
+    },
+    {
+      "id": "111",
+      "name": "Köpüklü Ayran",
+      "place": "Susurluk",
+      "region": "Marmara",
+      "category": "İçecekler",
+      "minutes": 5,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Yoğurt",
+          "grams": 500
+        },
+        {
+          "food": "Su",
+          "grams": 500
+        },
+        {
+          "food": "Tuz",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Soğuk yoğurdu tuzla pürüzsüz çırp.",
+        "Soğuk içme suyunu azar azar ekle. El blenderıyla yüzeyi köpürtene kadar karıştırıp bardaklara böl."
+      ]
+    },
+    {
+      "id": "112",
+      "name": "Vişne Hoşafı",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "İçecekler",
+      "minutes": 25,
+      "servings": 6,
+      "ingredients": [
+        {
+          "food": "Vişne",
+          "grams": 450
+        },
+        {
+          "food": "Şeker",
+          "grams": 110
+        },
+        {
+          "food": "Su",
+          "grams": 900
+        }
+      ],
+      "steps": [
+        "Vişnelerin saplarını ve çekirdeklerini ayır. Su ve şekeri tencerede kaynat.",
+        "Vişneleri ekleyip dağılmadan 8–10 dakika pişir. Soğuyunca meyveleriyle servis et."
+      ]
+    },
+    {
+      "id": "113",
+      "name": "Fıstıklı Baklava",
+      "place": "Gaziantep",
+      "region": "Güneydoğu Anadolu",
+      "category": "Tatlılar",
+      "minutes": 80,
+      "servings": 12,
+      "ingredients": [
+        {
+          "food": "Baklavalık yufka",
+          "grams": 400
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 170
+        },
+        {
+          "food": "Antep fıstığı",
+          "grams": 170
+        },
+        {
+          "food": "Şeker",
+          "grams": 420
+        },
+        {
+          "food": "Su",
+          "grams": 340
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 10
+        }
+      ],
+      "steps": [
+        "Şeker ve suyu 15 dakika kaynat. Limon ekleyip soğumaya bırak. Yağı erit, tepsiyi yağla.",
+        "Yufkaların yarısını aralarını ince yağlayarak diz. Çekilmiş fıstığı yay, kalan yufkaları aynı şekilde dizip baklava dilimlerine kes.",
+        "170 °C fırında katlar kızarıp çıtırlaşana kadar yaklaşık 45 dakika pişir. Sıcak tatlıya soğumuş şerbeti dök ve dinlendir."
+      ]
+    },
+    {
+      "id": "114",
+      "name": "Künefe",
+      "place": "Hatay",
+      "region": "Akdeniz",
+      "category": "Tatlılar",
+      "minutes": 45,
+      "servings": 6,
+      "ingredients": [
+        {
+          "food": "Tel kadayıf",
+          "grams": 250
+        },
+        {
+          "food": "Tuzsuz taze peynir",
+          "grams": 180
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 80
+        },
+        {
+          "food": "Şeker",
+          "grams": 220
+        },
+        {
+          "food": "Su",
+          "grams": 190
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 8
+        },
+        {
+          "food": "Antep fıstığı",
+          "grams": 18
+        }
+      ],
+      "steps": [
+        "Şeker, su ve limonla şerbet kaynatıp soğut. Kadayıfı doğrayıp eritilmiş yağla harmanla.",
+        "Tavanın tabanına yarısını bastır, dilim peyniri diz ve kalan kadayıfla ört.",
+        "Kısık ateşte altını kızart, tabakla çevirip diğer yüzünü pişir. Soğuk şerbeti döküp fıstıkla sıcak sun."
+      ]
+    },
+    {
+      "id": "115",
+      "name": "Fırın Sütlaç",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Tatlılar",
+      "minutes": 65,
+      "servings": 6,
+      "ingredients": [
+        {
+          "food": "Süt",
+          "grams": 1000
+        },
+        {
+          "food": "Pirinç",
+          "grams": 75
+        },
+        {
+          "food": "Şeker",
+          "grams": 140
+        },
+        {
+          "food": "Mısır nişastası",
+          "grams": 18
+        },
+        {
+          "food": "Su",
+          "grams": 350
+        }
+      ],
+      "steps": [
+        "Pirinci suda iyice yumuşat. Sütün küçük kısmını ayır, kalanını şekerle tencereye kat.",
+        "Nişastayı ayırdığın soğuk sütle aç. Karıştırarak ekle ve birkaç dakika kaynat.",
+        "Fırın kaselerine böl, yarılarına kadar su dolu tepside üst ızgarada beneklenene kadar kızart. Soğut."
+      ]
+    },
+    {
+      "id": "116",
+      "name": "Kazandibi",
+      "place": "İstanbul",
+      "region": "Marmara",
+      "category": "Tatlılar",
+      "minutes": 45,
+      "servings": 6,
+      "ingredients": [
+        {
+          "food": "Süt",
+          "grams": 900
+        },
+        {
+          "food": "Şeker",
+          "grams": 140
+        },
+        {
+          "food": "Mısır nişastası",
+          "grams": 55
+        },
+        {
+          "food": "Buğday unu",
+          "grams": 30
+        },
+        {
+          "food": "Pudra şekeri",
+          "grams": 25
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 10
+        }
+      ],
+      "steps": [
+        "Süt, şeker, nişasta ve unu soğukken çırp. Karıştırarak muhallebi kıvamına getir.",
+        "Kalın tabanlı metal tepsiyi yağlayıp pudra şekeri serp. Muhallebiyi yay ve ocakta tepsiyi gezdirerek tabanı karamelize et.",
+        "Buzdolabında tamamen soğut. Şeritler kesip kızarmış kısmı dışta kalacak şekilde kıvır."
+      ]
+    },
+    {
+      "id": "117",
+      "name": "Yalancı Tavukgöğsü",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Tatlılar",
+      "minutes": 30,
+      "servings": 6,
+      "ingredients": [
+        {
+          "food": "Süt",
+          "grams": 850
+        },
+        {
+          "food": "Buğday unu",
+          "grams": 95
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 60
+        },
+        {
+          "food": "Şeker",
+          "grams": 135
+        },
+        {
+          "food": "Tarçın",
+          "grams": 3
+        }
+      ],
+      "steps": [
+        "Tereyağında unu rengi dönmeden birkaç dakika kavur. Sütü azar azar çırparak ekle.",
+        "Şekeri katıp koyulaşana kadar karıştırarak kaynat. Ocaktan alıp mikserle çırp.",
+        "Islatılmış kaba yay, buzdolabında soğut. Dilimleyip tarçın serp."
+      ]
+    },
+    {
+      "id": "118",
+      "name": "Revani",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Tatlılar",
+      "minutes": 60,
+      "servings": 10,
+      "ingredients": [
+        {
+          "food": "İrmik",
+          "grams": 160
+        },
+        {
+          "food": "Buğday unu",
+          "grams": 110
+        },
+        {
+          "food": "Yumurta",
+          "grams": 150
+        },
+        {
+          "food": "Yoğurt",
+          "grams": 150
+        },
+        {
+          "food": "Şeker",
+          "grams": 320
+        },
+        {
+          "food": "Ayçiçek yağı",
+          "grams": 70
+        },
+        {
+          "food": "Kabartma tozu",
+          "grams": 8
+        },
+        {
+          "food": "Su",
+          "grams": 320
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 10
+        }
+      ],
+      "steps": [
+        "Şekerin yaklaşık üçte ikisini su ve limonla kaynatıp şerbeti soğut. Yumurtayı kalan şekerle çırp.",
+        "Yoğurt, yağ, irmik, un ve kabartma tozunu ekle. Yağlanmış tepside 175 °C fırında yaklaşık 30 dakika pişir.",
+        "Ilık keki dilimle, soğuk şerbeti gezdirip çekmesini bekle."
+      ]
+    },
+    {
+      "id": "119",
+      "name": "Şekerpare",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Tatlılar",
+      "minutes": 60,
+      "servings": 10,
+      "ingredients": [
+        {
+          "food": "Buğday unu",
+          "grams": 260
+        },
+        {
+          "food": "İrmik",
+          "grams": 55
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 100
+        },
+        {
+          "food": "Pudra şekeri",
+          "grams": 75
+        },
+        {
+          "food": "Yumurta",
+          "grams": 50
+        },
+        {
+          "food": "Kabartma tozu",
+          "grams": 6
+        },
+        {
+          "food": "Fındık",
+          "grams": 25
+        },
+        {
+          "food": "Şeker",
+          "grams": 260
+        },
+        {
+          "food": "Su",
+          "grams": 290
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 10
+        }
+      ],
+      "steps": [
+        "Su, şeker ve limonla 12 dakika şerbet kaynatıp ılıt. Yağ, pudra şekeri, yumurta, un, irmik ve kabartma tozunu yoğur.",
+        "Küçük oval parçalar yapıp üzerlerine fındık bastır. 180 °C fırında kızarana kadar pişir.",
+        "Sıcak kurabiyelere ılık şerbeti döküp dinlendir."
+      ]
+    },
+    {
+      "id": "120",
+      "name": "Tulumba Tatlısı",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Tatlılar",
+      "minutes": 60,
+      "servings": 8,
+      "ingredients": [
+        {
+          "food": "Buğday unu",
+          "grams": 180
+        },
+        {
+          "food": "Yumurta",
+          "grams": 150
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 30
+        },
+        {
+          "food": "Su",
+          "grams": 440
+        },
+        {
+          "food": "Şeker",
+          "grams": 240
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 8
+        },
+        {
+          "food": "Ayçiçek yağı",
+          "grams": 65
+        }
+      ],
+      "steps": [
+        "Şeker, suyun yaklaşık yarısı ve limonla şerbet kaynatıp soğut. Kalan suyu tereyağıyla kaynat, unu birden ekleyip toparlanana kadar karıştır.",
+        "Hamuru ılıt, yumurtaları tek tek yedir. Yıldız uçlu torbayla küçük parçaları derin tavadaki yağa sık.",
+        "Yağı ısıtıp tulumbaları yavaşça çevirerek iyice kızart. Süzüp soğuk şerbette kısa süre beklet."
+      ]
+    },
+    {
+      "id": "121",
+      "name": "Lokma",
+      "place": "İzmir",
+      "region": "Ege",
+      "category": "Tatlılar",
+      "minutes": 80,
+      "servings": 8,
+      "ingredients": [
+        {
+          "food": "Buğday unu",
+          "grams": 280
+        },
+        {
+          "food": "Kuru maya",
+          "grams": 5
+        },
+        {
+          "food": "Su",
+          "grams": 450
+        },
+        {
+          "food": "Şeker",
+          "grams": 240
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 8
+        },
+        {
+          "food": "Ayçiçek yağı",
+          "grams": 60
+        }
+      ],
+      "steps": [
+        "Un, maya ve suyun yaklaşık yarısını ılıtıp çırpıp 40 dakika mayalandır. Kalan su, şeker ve limonla şerbet kaynatıp soğut.",
+        "Hamuru yağlı kaşıkla minik parçalar halinde sıcak yağa bırak. Her yüzünü altın rengine kadar kızart.",
+        "Süzüp soğuk şerbete at. Kısa süre sonra çıkar ve servis et."
+      ]
+    },
+    {
+      "id": "122",
+      "name": "Un Helvası",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Tatlılar",
+      "minutes": 35,
+      "servings": 6,
+      "ingredients": [
+        {
+          "food": "Buğday unu",
+          "grams": 170
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 85
+        },
+        {
+          "food": "Şeker",
+          "grams": 145
+        },
+        {
+          "food": "Su",
+          "grams": 230
+        }
+      ],
+      "steps": [
+        "Şekeri sıcak suda erit. Ayrı tencerede tereyağını eritip unu ekle.",
+        "Kısık ateşte sürekli karıştır, fındık rengi ve kavruk bir koku alınca şekerli suyu dikkatlice ekle.",
+        "Suyunu çekip toparlanana kadar karıştır. Dinlendirip iki kaşıkla biçimlendir."
+      ]
+    },
+    {
+      "id": "123",
+      "name": "İrmik Helvası",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Tatlılar",
+      "minutes": 35,
+      "servings": 6,
+      "ingredients": [
+        {
+          "food": "İrmik",
+          "grams": 200
+        },
+        {
+          "food": "Tereyağı",
+          "grams": 75
+        },
+        {
+          "food": "Şeker",
+          "grams": 170
+        },
+        {
+          "food": "Süt",
+          "grams": 300
+        },
+        {
+          "food": "Su",
+          "grams": 120
+        },
+        {
+          "food": "Çam fıstığı",
+          "grams": 25
+        }
+      ],
+      "steps": [
+        "Tereyağında fıstıkları çevir. İrmiği ekleyip orta ateşte altın rengine kadar karıştır.",
+        "Süt, su ve şekeri ısıtıp azar azar irmiğe ekle. Kısık ateşte sıvıyı çektir, 10 dakika demlendir."
+      ]
+    },
+    {
+      "id": "124",
+      "name": "Aşure",
+      "place": "Türkiye",
+      "region": "Türkiye geneli",
+      "category": "Tatlılar",
+      "minutes": 130,
+      "servings": 12,
+      "ingredients": [
+        {
+          "food": "Aşurelik buğday",
+          "grams": 230
+        },
+        {
+          "food": "Haşlanmış nohut",
+          "grams": 130
+        },
+        {
+          "food": "Haşlanmış kuru fasulye",
+          "grams": 130
+        },
+        {
+          "food": "Kuru kayısı (sülfitsiz)",
+          "grams": 100
+        },
+        {
+          "food": "Kuru üzüm",
+          "grams": 80
+        },
+        {
+          "food": "Şeker",
+          "grams": 200
+        },
+        {
+          "food": "Su",
+          "grams": 1600
+        },
+        {
+          "food": "Ceviz",
+          "grams": 60
+        },
+        {
+          "food": "Nar tanesi",
+          "grams": 70
+        }
+      ],
+      "steps": [
+        "Buğdayı bir gece ıslatıp süz. Taze suyla iyice yumuşayıp kıvam verene kadar haşla.",
+        "Nohut ve fasulyeyi ekle. Küp kesilmiş kayısı, üzüm ve şekeri katıp 15 dakika hafifçe kaynat.",
+        "Kaselere paylaştır. Soğuduktan sonra nar ve cevizle süsle."
+      ]
+    },
+    {
+      "id": "125",
+      "name": "Kabak Tatlısı",
+      "place": "Afyonkarahisar",
+      "region": "Ege",
+      "category": "Tatlılar",
+      "minutes": 55,
+      "servings": 6,
+      "ingredients": [
+        {
+          "food": "Balkabağı",
+          "grams": 900
+        },
+        {
+          "food": "Şeker",
+          "grams": 230
+        },
+        {
+          "food": "Ceviz",
+          "grams": 65
+        }
+      ],
+      "steps": [
+        "Soyulmuş kabağı iri parçalara kes. Tencereye tek kat dizip şekeri serp ve sulanana kadar birkaç saat beklet.",
+        "Kısık ateşte kendi suyuyla yumuşayana kadar pişir. Kapağı açıp şerbeti koyulaştır. Soğutup dövülmüş ceviz ekle."
+      ]
+    },
+    {
+      "id": "126",
+      "name": "Ayva Tatlısı",
+      "place": "Bursa",
+      "region": "Marmara",
+      "category": "Tatlılar",
+      "minutes": 90,
+      "servings": 6,
+      "ingredients": [
+        {
+          "food": "Ayva",
+          "grams": 750
+        },
+        {
+          "food": "Şeker",
+          "grams": 220
+        },
+        {
+          "food": "Su",
+          "grams": 300
+        },
+        {
+          "food": "Limon suyu",
+          "grams": 15
+        },
+        {
+          "food": "Kaymak",
+          "grams": 90
+        }
+      ],
+      "steps": [
+        "Ayvaları soyup ikiye böl, çekirdek yataklarını çıkar ve yüzeyine limon sür.",
+        "Oyuklar yukarıda olacak şekilde diz. Şekeri paylaştır, suyu ve ayva çekirdeklerini tencereye ekle.",
+        "Kısık ateşte ayva yumuşayıp şurup renk alana kadar pişir. Çekirdekleri ayır, soğuyunca kaymakla sun."
+      ]
+    },
+    {
+      "id": "127",
+      "name": "Üzümlü Paluze",
+      "place": "Trakya",
+      "region": "Marmara",
+      "category": "Tatlılar",
+      "minutes": 25,
+      "servings": 4,
+      "ingredients": [
+        {
+          "food": "Üzüm suyu",
+          "grams": 550
+        },
+        {
+          "food": "Mısır nişastası",
+          "grams": 45
+        },
+        {
+          "food": "Şeker",
+          "grams": 35
+        },
+        {
+          "food": "Ceviz",
+          "grams": 30
+        }
+      ],
+      "steps": [
+        "Nişastayı üzüm suyunun az bir kısmıyla soğukken aç. Kalan üzüm suyu ve şekeri ısıt.",
+        "Nişastalı karışımı ince akıtarak ekle, parlak ve koyu kıvama gelene kadar karıştırarak kaynat.",
+        "Kaselere bölüp soğut ve ceviz serp."
+      ]
+    },
+    {
+      "id": "128",
+      "name": "Höşmerim",
+      "place": "Balıkesir",
+      "region": "Marmara",
+      "category": "Tatlılar",
+      "minutes": 35,
+      "servings": 6,
+      "ingredients": [
+        {
+          "food": "Tuzsuz taze peynir",
+          "grams": 350
+        },
+        {
+          "food": "İrmik",
+          "grams": 100
+        },
+        {
+          "food": "Şeker",
+          "grams": 150
+        },
+        {
+          "food": "Yumurta",
+          "grams": 50
+        },
+        {
+          "food": "Süt",
+          "grams": 120
+        }
+      ],
+      "steps": [
+        "Taze peyniri ufala. Süt ve çırpılmış yumurtayla tencereye alıp kısık ateşte sürekli karıştır.",
+        "İrmiği ve şekeri ilave et. Peynir eriyip irmik şişene kadar karıştırarak pişir. Ilık servis et."
+      ]
+    }
+  ]
+}
